@@ -26,44 +26,51 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=15603566" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cellmap_segmentation_challenge/utils/crops';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://raw.githubusercontent.com/janelia-cellmap/cellmap-data/main/docs/source/_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -89,7 +96,47 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -233,11 +280,18 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -280,18 +334,18 @@
 
 <span class="c1"># get constants from environment, falling back to defaults as needed</span>
 <span class="n">TEST_CROP_MANIFEST_URL</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
-    <span class="s2">&quot;CSC_TEST_CROP_MANIFEST_URL&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;https://raw.githubusercontent.com/janelia-cellmap/cellmap-segmentation-challenge/refs/heads/main/src/cellmap_segmentation_challenge/utils/test_crop_manifest.csv&quot;</span><span class="p">,</span>
+    <span class="s2">"CSC_TEST_CROP_MANIFEST_URL"</span><span class="p">,</span>
+    <span class="s2">"https://raw.githubusercontent.com/janelia-cellmap/cellmap-segmentation-challenge/refs/heads/main/src/cellmap_segmentation_challenge/utils/test_crop_manifest.csv"</span><span class="p">,</span>
 <span class="p">)</span>
 
 <span class="n">MANIFEST_URL</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
-    <span class="s2">&quot;CSC_FETCH_DATA_MANIFEST_URL&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;https://raw.githubusercontent.com/janelia-cellmap/cellmap-segmentation-challenge/refs/heads/main/src/cellmap_segmentation_challenge/utils/manifest.csv&quot;</span><span class="p">,</span>
+    <span class="s2">"CSC_FETCH_DATA_MANIFEST_URL"</span><span class="p">,</span>
+    <span class="s2">"https://raw.githubusercontent.com/janelia-cellmap/cellmap-segmentation-challenge/refs/heads/main/src/cellmap_segmentation_challenge/utils/manifest.csv"</span><span class="p">,</span>
 <span class="p">)</span>
 
 <span class="n">ZIP_MANIFEST_URL</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span>
-    <span class="s2">&quot;CSC_FETCH_ZIP_DATA_MANIFEST_URL&quot;</span><span class="p">,</span>
-    <span class="s2">&quot;https://raw.githubusercontent.com/janelia-cellmap/cellmap-segmentation-challenge/refs/heads/main/src/cellmap_segmentation_challenge/utils/zip_manifest.csv&quot;</span><span class="p">,</span>
+    <span class="s2">"CSC_FETCH_ZIP_DATA_MANIFEST_URL"</span><span class="p">,</span>
+    <span class="s2">"https://raw.githubusercontent.com/janelia-cellmap/cellmap-segmentation-challenge/refs/heads/main/src/cellmap_segmentation_challenge/utils/zip_manifest.csv"</span><span class="p">,</span>
 <span class="p">)</span>
 
 
@@ -309,38 +363,38 @@
         <span class="n">fs</span><span class="p">,</span> <span class="n">path</span> <span class="o">=</span> <span class="n">fsspec</span><span class="o">.</span><span class="n">url_to_fs</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">url</span><span class="p">))</span>
 
         <span class="c1"># Open the file using the filesystem and save locally</span>
-        <span class="k">with</span> <span class="n">fs</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s2">&quot;rb&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">src</span><span class="p">:</span>
+        <span class="k">with</span> <span class="n">fs</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span> <span class="k">as</span> <span class="n">src</span><span class="p">:</span>
             <span class="n">content</span> <span class="o">=</span> <span class="n">src</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
             <span class="k">if</span> <span class="ow">not</span> <span class="n">content</span><span class="p">:</span>
-                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Downloaded manifest is empty.&quot;</span><span class="p">)</span>
+                <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Downloaded manifest is empty."</span><span class="p">)</span>
         <span class="c1"># Only write if content differs from existing file</span>
         <span class="n">write_content</span> <span class="o">=</span> <span class="kc">True</span>
         <span class="k">if</span> <span class="n">local_path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
             <span class="k">try</span><span class="p">:</span>
-                <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">local_path</span><span class="p">,</span> <span class="s2">&quot;rb&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">existing</span><span class="p">:</span>
+                <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">local_path</span><span class="p">,</span> <span class="s2">"rb"</span><span class="p">)</span> <span class="k">as</span> <span class="n">existing</span><span class="p">:</span>
                     <span class="n">existing_content</span> <span class="o">=</span> <span class="n">existing</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
                 <span class="k">if</span> <span class="n">existing_content</span> <span class="o">==</span> <span class="n">content</span><span class="p">:</span>
                     <span class="n">write_content</span> <span class="o">=</span> <span class="kc">False</span>
             <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
                 <span class="k">pass</span>
         <span class="k">if</span> <span class="n">write_content</span><span class="p">:</span>
-            <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">local_path</span><span class="p">,</span> <span class="s2">&quot;wb&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">dst</span><span class="p">:</span>
+            <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">local_path</span><span class="p">,</span> <span class="s2">"wb"</span><span class="p">)</span> <span class="k">as</span> <span class="n">dst</span><span class="p">:</span>
                 <span class="n">dst</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">content</span><span class="p">)</span>
     <span class="k">except</span> <span class="ne">Exception</span><span class="p">:</span>
         <span class="k">if</span> <span class="n">local_path</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
             <span class="nb">print</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Failed to download manifest file from </span><span class="si">{</span><span class="n">url</span><span class="si">}</span><span class="s2">, using local file </span><span class="si">{</span><span class="n">local_path</span><span class="si">}</span><span class="s2">.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Failed to download manifest file from </span><span class="si">{</span><span class="n">url</span><span class="si">}</span><span class="s2">, using local file </span><span class="si">{</span><span class="n">local_path</span><span class="si">}</span><span class="s2">."</span>
             <span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Failed to download manifest file from </span><span class="si">{</span><span class="n">url</span><span class="si">}</span><span class="s2"> and no local file exists.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Failed to download manifest file from </span><span class="si">{</span><span class="n">url</span><span class="si">}</span><span class="s2"> and no local file exists."</span>
             <span class="p">)</span>
 
-    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">local_path</span><span class="p">,</span> <span class="s2">&quot;r&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">local_path</span><span class="p">,</span> <span class="s2">"r"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
         <span class="n">lines</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
 
     <span class="k">if</span> <span class="ow">not</span> <span class="n">lines</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Manifest file at </span><span class="si">{</span><span class="n">local_path</span><span class="si">}</span><span class="s2"> is empty.&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Manifest file at </span><span class="si">{</span><span class="n">local_path</span><span class="si">}</span><span class="s2"> is empty."</span><span class="p">)</span>
 
     <span class="n">head</span><span class="p">,</span> <span class="o">*</span><span class="n">rows</span> <span class="o">=</span> <span class="n">lines</span>
     <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">object</span><span class="o">.</span><span class="n">from_csv_row</span><span class="p">(</span><span class="n">row</span><span class="p">)</span> <span class="k">for</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">rows</span><span class="p">)</span></div>
@@ -351,7 +405,7 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.TestCropRow">[docs]</a>
 <span class="nd">@dataclass</span>
 <span class="k">class</span><span class="w"> </span><span class="nc">TestCropRow</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;A dataclass representing a row in the test crop manifest file.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""A dataclass representing a row in the test crop manifest file."""</span>
 
     <span class="nb">id</span><span class="p">:</span> <span class="nb">int</span>
     <span class="n">dataset</span><span class="p">:</span> <span class="nb">str</span>
@@ -364,15 +418,15 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.TestCropRow.from_csv_row">[docs]</a>
     <span class="nd">@classmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">from_csv_row</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">row</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Self</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Create a CropRow object from a CSV row.&quot;&quot;&quot;</span>
-        <span class="nb">id</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">class_label</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">,</span> <span class="n">translation</span><span class="p">,</span> <span class="n">shape</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="sd">"""Create a CropRow object from a CSV row."""</span>
+        <span class="nb">id</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">class_label</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">,</span> <span class="n">translation</span><span class="p">,</span> <span class="n">shape</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)</span>
         <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span>
             <span class="nb">int</span><span class="p">(</span><span class="nb">id</span><span class="p">),</span>
             <span class="n">dataset</span><span class="p">,</span>
             <span class="n">class_label</span><span class="p">,</span>
-            <span class="nb">tuple</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="n">voxel_size</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">&quot;[]&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;;&quot;</span><span class="p">))),</span>
-            <span class="nb">tuple</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="n">translation</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">&quot;[]&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;;&quot;</span><span class="p">))),</span>
-            <span class="nb">tuple</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="n">shape</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">&quot;[]&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;;&quot;</span><span class="p">))),</span>
+            <span class="nb">tuple</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="n">voxel_size</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">"[]"</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">";"</span><span class="p">))),</span>
+            <span class="nb">tuple</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="n">translation</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">"[]"</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">";"</span><span class="p">))),</span>
+            <span class="nb">tuple</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="n">shape</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">"[]"</span><span class="p">)</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">";"</span><span class="p">))),</span>
         <span class="p">)</span></div>
 </div>
 
@@ -383,7 +437,7 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">fetch_test_crop_manifest</span><span class="p">(</span>
     <span class="n">url</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">URL</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">TestCropRow</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Fetch a test manifest file from a URL and return a tuple of TestCropRow objects.</span>
 
 <span class="sd">    Parameters</span>
@@ -395,10 +449,10 @@
 <span class="sd">    -------</span>
 <span class="sd">    tuple[TestCropRow, ...]</span>
 <span class="sd">        A tuple of TestCropRow objects.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="n">url</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-        <span class="n">url</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;CSC_TEST_CROP_MANIFEST_URL&quot;</span><span class="p">,</span> <span class="n">TEST_CROP_MANIFEST_URL</span><span class="p">)</span>
-    <span class="k">return</span> <span class="n">fetch_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">&quot;test_crop_manifest.csv&quot;</span><span class="p">,</span> <span class="n">TestCropRow</span><span class="p">)</span></div>
+        <span class="n">url</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"CSC_TEST_CROP_MANIFEST_URL"</span><span class="p">,</span> <span class="n">TEST_CROP_MANIFEST_URL</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">fetch_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">"test_crop_manifest.csv"</span><span class="p">,</span> <span class="n">TestCropRow</span><span class="p">)</span></div>
 
 
 
@@ -406,7 +460,7 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.ZipDatasetRow">[docs]</a>
 <span class="nd">@dataclass</span>
 <span class="k">class</span><span class="w"> </span><span class="nc">ZipDatasetRow</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;A dataclass representing a row in the zip dataset manifest file.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""A dataclass representing a row in the zip dataset manifest file."""</span>
 
     <span class="n">all_res</span><span class="p">:</span> <span class="nb">bool</span>
     <span class="n">padding</span><span class="p">:</span> <span class="nb">int</span>
@@ -417,9 +471,9 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.ZipDatasetRow.from_csv_row">[docs]</a>
     <span class="nd">@classmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">from_csv_row</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">row</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Self</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Create a CropRow object from a CSV row.&quot;&quot;&quot;</span>
-        <span class="n">all_res</span><span class="p">,</span> <span class="n">padding</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">url</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">)</span>
-        <span class="n">all_res</span> <span class="o">=</span> <span class="n">all_res</span> <span class="o">==</span> <span class="s2">&quot;True&quot;</span>
+<span class="w">        </span><span class="sd">"""Create a CropRow object from a CSV row."""</span>
+        <span class="n">all_res</span><span class="p">,</span> <span class="n">padding</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">url</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)</span>
+        <span class="n">all_res</span> <span class="o">=</span> <span class="n">all_res</span> <span class="o">==</span> <span class="s2">"True"</span>
         <span class="n">padding</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">padding</span><span class="p">)</span>
         <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span><span class="n">all_res</span><span class="p">,</span> <span class="n">padding</span><span class="p">,</span> <span class="n">name</span><span class="p">,</span> <span class="n">URL</span><span class="p">(</span><span class="n">url</span><span class="p">))</span></div>
 </div>
@@ -429,7 +483,7 @@
 <div class="viewcode-block" id="fetch_zip_manifest">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.fetch_zip_manifest">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">fetch_zip_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">URL</span> <span class="o">=</span> <span class="n">ZIP_MANIFEST_URL</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">ZipDatasetRow</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Fetch a manifest file from a URL and return a tuple of ZipDatasetRow objects.</span>
 
 <span class="sd">    Parameters</span>
@@ -441,8 +495,8 @@
 <span class="sd">    -------</span>
 <span class="sd">    tuple[ZipDatasetRow, ...]</span>
 <span class="sd">        A tuple of ZipDatasetRow objects.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="k">return</span> <span class="n">fetch_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">&quot;zip_manifest.csv&quot;</span><span class="p">,</span> <span class="n">ZipDatasetRow</span><span class="p">)</span></div>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">fetch_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">"zip_manifest.csv"</span><span class="p">,</span> <span class="n">ZipDatasetRow</span><span class="p">)</span></div>
 
 
 
@@ -450,7 +504,7 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.CropRow">[docs]</a>
 <span class="nd">@dataclass</span>
 <span class="k">class</span><span class="w"> </span><span class="nc">CropRow</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;A dataclass representing a row in the crop manifest file.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""A dataclass representing a row in the crop manifest file."""</span>
 
     <span class="nb">id</span><span class="p">:</span> <span class="nb">int</span>
     <span class="n">dataset</span><span class="p">:</span> <span class="nb">str</span>
@@ -462,8 +516,8 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.CropRow.from_csv_row">[docs]</a>
     <span class="nd">@classmethod</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">from_csv_row</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">row</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Self</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Create a CropRow object from a CSV row.&quot;&quot;&quot;</span>
-        <span class="nb">id</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">alignment</span><span class="p">,</span> <span class="n">gt_source</span><span class="p">,</span> <span class="n">em_url</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">)</span>
+<span class="w">        </span><span class="sd">"""Create a CropRow object from a CSV row."""</span>
+        <span class="nb">id</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">alignment</span><span class="p">,</span> <span class="n">gt_source</span><span class="p">,</span> <span class="n">em_url</span> <span class="o">=</span> <span class="n">row</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)</span>
         <span class="k">return</span> <span class="bp">cls</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="nb">id</span><span class="p">),</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">alignment</span><span class="p">,</span> <span class="n">URL</span><span class="p">(</span><span class="n">gt_source</span><span class="p">),</span> <span class="n">URL</span><span class="p">(</span><span class="n">em_url</span><span class="p">))</span></div>
 </div>
 
@@ -472,7 +526,7 @@
 <div class="viewcode-block" id="fetch_crop_manifest">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.fetch_crop_manifest">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">fetch_crop_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="n">URL</span> <span class="o">=</span> <span class="n">MANIFEST_URL</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">CropRow</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Fetch a manifest file from a URL and return a tuple of CropRow objects.</span>
 
 <span class="sd">    Parameters</span>
@@ -484,8 +538,8 @@
 <span class="sd">    -------</span>
 <span class="sd">    tuple[CropRow, ...]</span>
 <span class="sd">        A tuple of CropRow objects.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="k">return</span> <span class="n">fetch_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">&quot;manifest.csv&quot;</span><span class="p">,</span> <span class="n">CropRow</span><span class="p">)</span></div>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="n">fetch_manifest</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="s2">"manifest.csv"</span><span class="p">,</span> <span class="n">CropRow</span><span class="p">)</span></div>
 
 
 
@@ -496,7 +550,7 @@
 <div class="viewcode-block" id="get_test_crop_labels">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.crops.get_test_crop_labels">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">get_test_crop_labels</span><span class="p">(</span><span class="n">crop_id</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Get the list of class labels that should be scored for a specific test crop.</span>
 
 <span class="sd">    Parameters</span>
@@ -508,7 +562,7 @@
 <span class="sd">    -------</span>
 <span class="sd">    list[str]</span>
 <span class="sd">        A list of class labels that should be scored for the test crop.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">labels</span> <span class="o">=</span> <span class="p">[</span><span class="n">crop</span><span class="o">.</span><span class="n">class_label</span> <span class="k">for</span> <span class="n">crop</span> <span class="ow">in</span> <span class="n">TEST_CROPS</span> <span class="k">if</span> <span class="n">crop</span><span class="o">.</span><span class="n">id</span> <span class="o">==</span> <span class="n">crop_id</span><span class="p">]</span>
     <span class="k">return</span> <span class="n">labels</span></div>
 
@@ -519,7 +573,7 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">get_test_crops</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">tuple</span><span class="p">[</span><span class="n">CropRow</span><span class="p">,</span> <span class="o">...</span><span class="p">]:</span>
     <span class="n">_test_crops</span> <span class="o">=</span> <span class="n">fetch_test_crop_manifest</span><span class="p">()</span>
     <span class="n">dataset_em_meta</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="n">crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;em_url&quot;</span><span class="p">:</span> <span class="n">crop</span><span class="o">.</span><span class="n">em_url</span><span class="p">,</span> <span class="s2">&quot;alignment&quot;</span><span class="p">:</span> <span class="n">crop</span><span class="o">.</span><span class="n">alignment</span><span class="p">}</span>
+        <span class="n">crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">:</span> <span class="p">{</span><span class="s2">"em_url"</span><span class="p">:</span> <span class="n">crop</span><span class="o">.</span><span class="n">em_url</span><span class="p">,</span> <span class="s2">"alignment"</span><span class="p">:</span> <span class="n">crop</span><span class="o">.</span><span class="n">alignment</span><span class="p">}</span>
         <span class="k">for</span> <span class="n">crop</span> <span class="ow">in</span> <span class="n">fetch_crop_manifest</span><span class="p">()</span>
     <span class="p">}</span>
     <span class="n">test_crops</span> <span class="o">=</span> <span class="p">[]</span>
@@ -543,7 +597,7 @@
             <span class="n">new_test_crop</span> <span class="o">=</span> <span class="n">TestCropRow</span><span class="p">(</span>
                 <span class="n">test_crop</span><span class="o">.</span><span class="n">id</span><span class="p">,</span>
                 <span class="n">test_crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span>
-                <span class="s2">&quot;test&quot;</span><span class="p">,</span>
+                <span class="s2">"test"</span><span class="p">,</span>
                 <span class="nb">tuple</span><span class="p">(</span><span class="n">new_voxel_size</span><span class="p">),</span>
                 <span class="nb">tuple</span><span class="p">(</span><span class="n">new_translation</span><span class="p">),</span>
                 <span class="nb">tuple</span><span class="p">(</span><span class="n">new_shape</span><span class="p">),</span>
@@ -556,22 +610,22 @@
         <span class="n">new_crop</span> <span class="o">=</span> <span class="n">CropRow</span><span class="p">(</span>
             <span class="nb">id</span><span class="p">,</span>
             <span class="n">test_crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">,</span>
-            <span class="n">dataset_em_meta</span><span class="p">[</span><span class="n">test_crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">][</span><span class="s2">&quot;alignment&quot;</span><span class="p">],</span>
+            <span class="n">dataset_em_meta</span><span class="p">[</span><span class="n">test_crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">][</span><span class="s2">"alignment"</span><span class="p">],</span>
             <span class="n">test_crop</span><span class="p">,</span>
-            <span class="n">dataset_em_meta</span><span class="p">[</span><span class="n">test_crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">][</span><span class="s2">&quot;em_url&quot;</span><span class="p">],</span>
+            <span class="n">dataset_em_meta</span><span class="p">[</span><span class="n">test_crop</span><span class="o">.</span><span class="n">dataset</span><span class="p">][</span><span class="s2">"em_url"</span><span class="p">],</span>
         <span class="p">)</span>
         <span class="n">test_crops</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">new_crop</span><span class="p">)</span>
     <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">test_crops</span><span class="p">)</span></div>
 
 
 
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
     <span class="n">sizes</span> <span class="o">=</span> <span class="p">{}</span>
     <span class="k">for</span> <span class="n">crop</span> <span class="ow">in</span> <span class="n">TEST_CROPS</span><span class="p">:</span>
         <span class="k">if</span> <span class="n">crop</span><span class="o">.</span><span class="n">id</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">sizes</span><span class="p">:</span>
             <span class="n">sizes</span><span class="p">[</span><span class="n">crop</span><span class="o">.</span><span class="n">id</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="n">crop</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
     <span class="n">total_size</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">sizes</span><span class="o">.</span><span class="n">values</span><span class="p">()))</span> <span class="o">/</span> <span class="mf">1e9</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Rough total size of raw data for test crops is </span><span class="si">{</span><span class="n">total_size</span><span class="si">}</span><span class="s2"> GB&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Rough total size of raw data for test crops is </span><span class="si">{</span><span class="n">total_size</span><span class="si">}</span><span class="s2"> GB"</span><span class="p">)</span>
 </pre></div>
 
                 </article>
@@ -634,8 +688,8 @@ By Jeff Rhoades, Emma Avetissian, Davis Vann Bennett, Marwan Zouinkhi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

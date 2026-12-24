@@ -27,24 +27,25 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="_static/custom.css?v=15603566" />
   
   <!-- So that users can add custom icons -->
-  <script src="_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="_static/doctools.js?v=fd6eb6e6"></script>
     <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'cellmap-schemas';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://raw.githubusercontent.com/janelia-cellmap/cellmap-data/main/docs/source/_static/favicon.ico"/>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -53,20 +54,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -92,7 +99,51 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -282,11 +333,18 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -314,8 +372,8 @@
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">CellMap Schemas</a><ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">CellMap Schemas</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#example-creating-an-n5-hierarchy-for-neuroglancer">Example: creating an N5 hierarchy for Neuroglancer</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#example-validating-a-container-with-the-cli">Example: validating a container with the cli</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cellmap-schemas-inspect"><code class="docutils literal notranslate"><span class="pre">cellmap-schemas</span> <span class="pre">inspect</span></code></a></li>
@@ -353,10 +411,10 @@
 <span class="n">data_ds</span> <span class="o">=</span> <span class="n">data</span><span class="p">[::</span><span class="mi">2</span><span class="p">,</span> <span class="p">::</span><span class="mi">2</span><span class="p">]</span>
 <span class="n">arrays</span> <span class="o">=</span> <span class="n">data</span><span class="p">,</span> <span class="n">data_ds</span>
 <span class="n">scales</span> <span class="o">=</span> <span class="p">(</span><span class="mf">4.0</span><span class="p">,</span> <span class="mf">5.0</span><span class="p">),</span> <span class="p">(</span><span class="mf">8.0</span><span class="p">,</span> <span class="mf">10.0</span><span class="p">)</span>
-<span class="n">units</span> <span class="o">=</span> <span class="s1">&#39;nm&#39;</span><span class="p">,</span> <span class="s1">&#39;nm&#39;</span>
-<span class="n">axes</span> <span class="o">=</span> <span class="s1">&#39;y&#39;</span><span class="p">,</span><span class="s1">&#39;x&#39;</span>
-<span class="n">units</span> <span class="o">=</span> <span class="s1">&#39;nm&#39;</span><span class="p">,</span><span class="s1">&#39;nm&#39;</span>
-<span class="n">paths</span> <span class="o">=</span> <span class="s1">&#39;s0&#39;</span><span class="p">,</span> <span class="s1">&#39;s1&#39;</span>
+<span class="n">units</span> <span class="o">=</span> <span class="s1">'nm'</span><span class="p">,</span> <span class="s1">'nm'</span>
+<span class="n">axes</span> <span class="o">=</span> <span class="s1">'y'</span><span class="p">,</span><span class="s1">'x'</span>
+<span class="n">units</span> <span class="o">=</span> <span class="s1">'nm'</span><span class="p">,</span><span class="s1">'nm'</span>
+<span class="n">paths</span> <span class="o">=</span> <span class="s1">'s0'</span><span class="p">,</span> <span class="s1">'s1'</span>
 
 <span class="c1"># the dimension_order parameter indicates that our axes and scales are in C order</span>
 <span class="c1"># N5 metadata uses F order, and so those paramters will be flipped in the resulting</span>
@@ -367,67 +425,67 @@
     <span class="n">scales</span><span class="o">=</span><span class="n">scales</span><span class="p">,</span>
     <span class="n">axes</span><span class="o">=</span><span class="n">axes</span><span class="p">,</span>
     <span class="n">units</span><span class="o">=</span><span class="n">units</span><span class="p">,</span>
-    <span class="n">dimension_order</span><span class="o">=</span><span class="s2">&quot;C&quot;</span><span class="p">)</span>
+    <span class="n">dimension_order</span><span class="o">=</span><span class="s2">"C"</span><span class="p">)</span>
 
 <span class="c1"># print out the attributes of the group model</span>
 <span class="c1"># note that the axes are flipped relative to their input order</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">group_model</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude</span><span class="o">=</span><span class="s1">&#39;members&#39;</span><span class="p">))</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">group_model</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude</span><span class="o">=</span><span class="s1">'members'</span><span class="p">))</span>
+<span class="sd">"""</span>
 <span class="sd">{</span>
-<span class="sd">    &#39;zarr_version&#39;: 2,</span>
-<span class="sd">    &#39;attributes&#39;: {</span>
-<span class="sd">        &#39;axes&#39;: (&#39;x&#39;, &#39;y&#39;),</span>
-<span class="sd">        &#39;units&#39;: (&#39;nm&#39;, &#39;nm&#39;),</span>
-<span class="sd">        &#39;scales&#39;: ((1, 1), (2, 2)),</span>
-<span class="sd">        &#39;pixelResolution&#39;: {&#39;dimensions&#39;: (5.0, 4.0), &#39;unit&#39;: &#39;nm&#39;},</span>
+<span class="sd">    'zarr_version': 2,</span>
+<span class="sd">    'attributes': {</span>
+<span class="sd">        'axes': ('x', 'y'),</span>
+<span class="sd">        'units': ('nm', 'nm'),</span>
+<span class="sd">        'scales': ((1, 1), (2, 2)),</span>
+<span class="sd">        'pixelResolution': {'dimensions': (5.0, 4.0), 'unit': 'nm'},</span>
 <span class="sd">    },</span>
 <span class="sd">}</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 
 <span class="c1"># print out the members of the group model</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">group_model</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude</span><span class="o">=</span><span class="s1">&#39;attributes&#39;</span><span class="p">))</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">group_model</span><span class="o">.</span><span class="n">model_dump</span><span class="p">(</span><span class="n">exclude</span><span class="o">=</span><span class="s1">'attributes'</span><span class="p">))</span>
+<span class="sd">"""</span>
 <span class="sd">{</span>
-<span class="sd">    &#39;zarr_version&#39;: 2,</span>
-<span class="sd">    &#39;members&#39;: {</span>
-<span class="sd">        &#39;s0&#39;: {</span>
-<span class="sd">            &#39;zarr_version&#39;: 2,</span>
-<span class="sd">            &#39;attributes&#39;: {&#39;pixelResolution&#39;: {&#39;dimensions&#39;: (5.0, 4.0), &#39;unit&#39;: &#39;nm&#39;}},</span>
-<span class="sd">            &#39;shape&#39;: (4, 4),</span>
-<span class="sd">            &#39;chunks&#39;: (4, 4),</span>
-<span class="sd">            &#39;dtype&#39;: &#39;&lt;i8&#39;,</span>
-<span class="sd">            &#39;fill_value&#39;: 0,</span>
-<span class="sd">            &#39;order&#39;: &#39;C&#39;,</span>
-<span class="sd">            &#39;filters&#39;: None,</span>
-<span class="sd">            &#39;dimension_separator&#39;: &#39;/&#39;,</span>
-<span class="sd">            &#39;compressor&#39;: None,</span>
+<span class="sd">    'zarr_version': 2,</span>
+<span class="sd">    'members': {</span>
+<span class="sd">        's0': {</span>
+<span class="sd">            'zarr_version': 2,</span>
+<span class="sd">            'attributes': {'pixelResolution': {'dimensions': (5.0, 4.0), 'unit': 'nm'}},</span>
+<span class="sd">            'shape': (4, 4),</span>
+<span class="sd">            'chunks': (4, 4),</span>
+<span class="sd">            'dtype': '&lt;i8',</span>
+<span class="sd">            'fill_value': 0,</span>
+<span class="sd">            'order': 'C',</span>
+<span class="sd">            'filters': None,</span>
+<span class="sd">            'dimension_separator': '/',</span>
+<span class="sd">            'compressor': None,</span>
 <span class="sd">        },</span>
-<span class="sd">        &#39;s1&#39;: {</span>
-<span class="sd">            &#39;zarr_version&#39;: 2,</span>
-<span class="sd">            &#39;attributes&#39;: {</span>
-<span class="sd">                &#39;pixelResolution&#39;: {&#39;dimensions&#39;: (10.0, 8.0), &#39;unit&#39;: &#39;nm&#39;}</span>
+<span class="sd">        's1': {</span>
+<span class="sd">            'zarr_version': 2,</span>
+<span class="sd">            'attributes': {</span>
+<span class="sd">                'pixelResolution': {'dimensions': (10.0, 8.0), 'unit': 'nm'}</span>
 <span class="sd">            },</span>
-<span class="sd">            &#39;shape&#39;: (2, 2),</span>
-<span class="sd">            &#39;chunks&#39;: (4, 4),</span>
-<span class="sd">            &#39;dtype&#39;: &#39;&lt;i8&#39;,</span>
-<span class="sd">            &#39;fill_value&#39;: 0,</span>
-<span class="sd">            &#39;order&#39;: &#39;C&#39;,</span>
-<span class="sd">            &#39;filters&#39;: None,</span>
-<span class="sd">            &#39;dimension_separator&#39;: &#39;/&#39;,</span>
-<span class="sd">            &#39;compressor&#39;: None,</span>
+<span class="sd">            'shape': (2, 2),</span>
+<span class="sd">            'chunks': (4, 4),</span>
+<span class="sd">            'dtype': '&lt;i8',</span>
+<span class="sd">            'fill_value': 0,</span>
+<span class="sd">            'order': 'C',</span>
+<span class="sd">            'filters': None,</span>
+<span class="sd">            'dimension_separator': '/',</span>
+<span class="sd">            'compressor': None,</span>
 <span class="sd">        },</span>
 <span class="sd">    },</span>
 <span class="sd">}</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 </pre></div>
 </div>
 <p>The above example did not write out any of the arrays to disk. To do this, you can use the <code class="docutils literal notranslate"><span class="pre">to_zarr</span></code>
 method of <code class="docutils literal notranslate"><span class="pre">Group</span></code> to create a hierarchy in storage, then write the arrays.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">zarr</span><span class="w"> </span><span class="kn">import</span> <span class="n">N5FSStore</span>
-<span class="n">store</span> <span class="o">=</span> <span class="n">N5FSStore</span><span class="p">(</span><span class="s1">&#39;path/to/n5/data.n5&#39;</span><span class="p">)</span>
-<span class="n">group</span> <span class="o">=</span> <span class="n">group_model</span><span class="o">.</span><span class="n">to_zarr</span><span class="p">(</span><span class="n">store</span><span class="o">=</span><span class="n">store</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s1">&#39;image&#39;</span><span class="p">)</span>
-<span class="n">group</span><span class="p">[</span><span class="s1">&#39;s0&#39;</span><span class="p">][:]</span> <span class="o">=</span> <span class="n">arrays</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
-<span class="n">group</span><span class="p">[</span><span class="s1">&#39;s1&#39;</span><span class="p">][:]</span> <span class="o">=</span> <span class="n">arrays</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
+<span class="n">store</span> <span class="o">=</span> <span class="n">N5FSStore</span><span class="p">(</span><span class="s1">'path/to/n5/data.n5'</span><span class="p">)</span>
+<span class="n">group</span> <span class="o">=</span> <span class="n">group_model</span><span class="o">.</span><span class="n">to_zarr</span><span class="p">(</span><span class="n">store</span><span class="o">=</span><span class="n">store</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s1">'image'</span><span class="p">)</span>
+<span class="n">group</span><span class="p">[</span><span class="s1">'s0'</span><span class="p">][:]</span> <span class="o">=</span> <span class="n">arrays</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">group</span><span class="p">[</span><span class="s1">'s1'</span><span class="p">][:]</span> <span class="o">=</span> <span class="n">arrays</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
 </pre></div>
 </div>
 </section>
@@ -439,9 +497,9 @@ method of <code class="docutils literal notranslate"><span class="pre">Group</sp
 <p>The command <code class="docutils literal notranslate"><span class="pre">cellmap-schemas</span> <span class="pre">inspect</span> <span class="pre">&lt;url&gt;</span></code> will print a summary of a Zarr array or group located at <code class="docutils literal notranslate"><span class="pre">&lt;url&gt;</span></code> to the command line.</p>
 <p>In the following example, we create an array locally, then inspect it:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">zarr</span>
-<span class="n">store</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">NestedDirectoryStore</span><span class="p">(</span><span class="s1">&#39;/tmp/tmp.zarr&#39;</span><span class="p">)</span>
-<span class="n">array</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s1">&#39;test&#39;</span><span class="p">,</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">10</span><span class="p">))</span>
-<span class="n">array</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">put</span><span class="p">({</span><span class="s1">&#39;foo&#39;</span><span class="p">:</span> <span class="mi">10</span><span class="p">})</span>
+<span class="n">store</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">NestedDirectoryStore</span><span class="p">(</span><span class="s1">'/tmp/tmp.zarr'</span><span class="p">)</span>
+<span class="n">array</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">store</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="s1">'test'</span><span class="p">,</span> <span class="n">shape</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span><span class="mi">10</span><span class="p">))</span>
+<span class="n">array</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">put</span><span class="p">({</span><span class="s1">'foo'</span><span class="p">:</span> <span class="mi">10</span><span class="p">})</span>
 </pre></div>
 </div>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>$<span class="w"> </span>cellmap-schemas<span class="w"> </span>inspect<span class="w"> </span>/tmp/tmp.zarr/test
@@ -530,8 +588,8 @@ method of <code class="docutils literal notranslate"><span class="pre">Group</sp
     <i class="fa-solid fa-list"></i> Contents
   </div>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">CellMap Schemas</a><ul class="visible nav section-nav flex-column">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">CellMap Schemas</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#example-creating-an-n5-hierarchy-for-neuroglancer">Example: creating an N5 hierarchy for Neuroglancer</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#example-validating-a-container-with-the-cli">Example: validating a container with the cli</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#cellmap-schemas-inspect"><code class="docutils literal notranslate"><span class="pre">cellmap-schemas</span> <span class="pre">inspect</span></code></a></li>
@@ -591,8 +649,8 @@ By Jeff Rhoades, Emma Avetissian, Davis Vann Bennett, Marwan Zouinkhi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

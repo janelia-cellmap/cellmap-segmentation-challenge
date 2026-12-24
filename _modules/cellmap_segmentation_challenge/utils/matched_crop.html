@@ -26,44 +26,51 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=15603566" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cellmap_segmentation_challenge/utils/matched_crop';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://raw.githubusercontent.com/janelia-cellmap/cellmap-data/main/docs/source/_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -89,7 +96,47 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -233,11 +280,18 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -289,7 +343,7 @@
 <span class="c1"># Can be set via environment variable for flexibility</span>
 <span class="c1"># Default is 16x in each dimension (4096x total volume size ratio)</span>
 <span class="c1"># With chunked loading, we can handle larger arrays without loading all into memory at once</span>
-<span class="n">MAX_VOLUME_SIZE_RATIO</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;MAX_VOLUME_SIZE_RATIO&quot;</span><span class="p">,</span> <span class="mi">16</span><span class="o">**</span><span class="mi">3</span><span class="p">))</span>
+<span class="n">MAX_VOLUME_SIZE_RATIO</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"MAX_VOLUME_SIZE_RATIO"</span><span class="p">,</span> <span class="mi">16</span><span class="o">**</span><span class="mi">3</span><span class="p">))</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_get_attr_any</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="n">keys</span><span class="p">):</span>
@@ -300,14 +354,14 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_parse_voxel_size</span><span class="p">(</span><span class="n">attrs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]]:</span>
-    <span class="n">vs</span> <span class="o">=</span> <span class="n">_get_attr_any</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;voxel_size&quot;</span><span class="p">,</span> <span class="s2">&quot;resolution&quot;</span><span class="p">,</span> <span class="s2">&quot;scale&quot;</span><span class="p">])</span>
+    <span class="n">vs</span> <span class="o">=</span> <span class="n">_get_attr_any</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="p">[</span><span class="s2">"voxel_size"</span><span class="p">,</span> <span class="s2">"resolution"</span><span class="p">,</span> <span class="s2">"scale"</span><span class="p">])</span>
     <span class="k">if</span> <span class="n">vs</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="k">return</span> <span class="kc">None</span>
     <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">vs</span><span class="p">)</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_parse_translation</span><span class="p">(</span><span class="n">attrs</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]]:</span>
-    <span class="n">tr</span> <span class="o">=</span> <span class="n">_get_attr_any</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;translation&quot;</span><span class="p">,</span> <span class="s2">&quot;offset&quot;</span><span class="p">])</span>
+    <span class="n">tr</span> <span class="o">=</span> <span class="n">_get_attr_any</span><span class="p">(</span><span class="n">attrs</span><span class="p">,</span> <span class="p">[</span><span class="s2">"translation"</span><span class="p">,</span> <span class="s2">"offset"</span><span class="p">])</span>
     <span class="k">if</span> <span class="n">tr</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="k">return</span> <span class="kc">None</span>
     <span class="k">return</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">tr</span><span class="p">)</span>
@@ -330,7 +384,7 @@
             <span class="n">pad_width</span><span class="o">.</span><span class="n">append</span><span class="p">((</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">))</span>
 
     <span class="k">if</span> <span class="nb">any</span><span class="p">(</span><span class="n">p</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">for</span> <span class="n">pads</span> <span class="ow">in</span> <span class="n">pad_width</span> <span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">pads</span><span class="p">):</span>
-        <span class="n">resized</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">pad</span><span class="p">(</span><span class="n">resized</span><span class="p">,</span> <span class="n">pad_width</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;constant&quot;</span><span class="p">,</span> <span class="n">constant_values</span><span class="o">=</span><span class="n">pad_value</span><span class="p">)</span>
+        <span class="n">resized</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">pad</span><span class="p">(</span><span class="n">resized</span><span class="p">,</span> <span class="n">pad_width</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"constant"</span><span class="p">,</span> <span class="n">constant_values</span><span class="o">=</span><span class="n">pad_value</span><span class="p">)</span>
 
     <span class="n">slices</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">target_shape</span><span class="p">)):</span>
@@ -362,23 +416,23 @@
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_warn_nan</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">nan_count</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">nan_count</span><span class="si">}</span><span class="s2"> NaN value(s) found in raw &#39;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">class_label</span><span class="si">}</span><span class="s2">&#39; array &quot;</span>
-            <span class="s2">&quot;before resampling. NaNs will be treated as background (0) and may spread to &quot;</span>
-            <span class="s2">&quot;neighboring voxels during interpolation, negatively affecting scores.&quot;</span>
+            <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">nan_count</span><span class="si">}</span><span class="s2"> NaN value(s) found in raw '</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">class_label</span><span class="si">}</span><span class="s2">' array "</span>
+            <span class="s2">"before resampling. NaNs will be treated as background (0) and may spread to "</span>
+            <span class="s2">"neighboring voxels during interpolation, negatively affecting scores."</span>
         <span class="p">)</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_select_non_ome_level</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">grp</span><span class="p">:</span> <span class="n">zarr</span><span class="o">.</span><span class="n">Group</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Tuple</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]]]:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Heuristic: choose among arrays like s0/s1/... (or any array keys) by voxel_size attrs.</span>
 <span class="sd">        Preference: pick the level whose voxel_size is &lt;= target_voxel_size (finer or equal to target resolution)</span>
 <span class="sd">        and closest to target; else closest overall.</span>
 <span class="sd">        Returns (array_key, voxel_size, translation)</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">keys</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">grp</span><span class="o">.</span><span class="n">array_keys</span><span class="p">())</span>
         <span class="k">if</span> <span class="ow">not</span> <span class="n">keys</span><span class="p">:</span>
-            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;No arrays found under </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"No arrays found under </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
         <span class="n">tgt</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_voxel_size</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
 
@@ -419,7 +473,7 @@
         <span class="n">tgt_size</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_shape</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">tgt_size</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Invalid target shape </span><span class="si">{</span><span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_shape</span><span class="p">)</span><span class="si">}</span><span class="s2">: product of dimensions is zero.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Invalid target shape </span><span class="si">{</span><span class="nb">tuple</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_shape</span><span class="p">)</span><span class="si">}</span><span class="s2">: product of dimensions is zero."</span>
             <span class="p">)</span>
         <span class="n">src_size</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="n">source_shape</span><span class="p">)</span>
         <span class="n">ratio</span> <span class="o">=</span> <span class="n">src_size</span> <span class="o">/</span> <span class="n">tgt_size</span>
@@ -433,35 +487,35 @@
     <span class="k">def</span><span class="w"> </span><span class="nf">_should_use_chunked_loading</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">ratio</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">estimated_memory_mb</span><span class="p">:</span> <span class="nb">float</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">bool</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Determine if we should use chunked loading based on size ratio.</span>
 <span class="sd">        Chunked loading is used when the array is large but within acceptable limits.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="c1"># Use chunked loading if ratio is high but not exceeding the limit</span>
         <span class="c1"># This allows processing of larger arrays without exceeding memory</span>
         <span class="k">if</span> <span class="n">ratio</span> <span class="o">&gt;</span> <span class="n">MAX_VOLUME_SIZE_RATIO</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Source array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2"> is too large compared to target shape: &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;ratio </span><span class="si">{</span><span class="n">ratio</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">x &gt; </span><span class="si">{</span><span class="n">MAX_VOLUME_SIZE_RATIO</span><span class="si">}</span><span class="s2">x limit. &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;Estimated memory: </span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB. &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;Please downsample your predictions to a resolution closer to the target.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Source array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2"> is too large compared to target shape: "</span>
+                <span class="sa">f</span><span class="s2">"ratio </span><span class="si">{</span><span class="n">ratio</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">x &gt; </span><span class="si">{</span><span class="n">MAX_VOLUME_SIZE_RATIO</span><span class="si">}</span><span class="s2">x limit. "</span>
+                <span class="sa">f</span><span class="s2">"Estimated memory: </span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB. "</span>
+                <span class="sa">f</span><span class="s2">"Please downsample your predictions to a resolution closer to the target."</span>
             <span class="p">)</span>
 
         <span class="c1"># Use chunked loading for arrays that would use significant memory</span>
         <span class="k">if</span> <span class="n">estimated_memory_mb</span> <span class="o">&gt;</span> <span class="mi">500</span><span class="p">:</span>
             <span class="n">logger</span><span class="o">.</span><span class="n">debug</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2"> is large (estimated </span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB). Using chunked loading to reduce memory usage.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2"> is large (estimated </span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB). Using chunked loading to reduce memory usage."</span>
             <span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">logger</span><span class="o">.</span><span class="n">debug</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2"> is estimated to use </span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB, which is within memory limits. Loading normally.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2"> is estimated to use </span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB, which is within memory limits. Loading normally."</span>
             <span class="p">)</span>
         <span class="k">return</span> <span class="n">estimated_memory_mb</span> <span class="o">&gt;</span> <span class="mi">500</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_load_array_chunked</span><span class="p">(</span>
         <span class="bp">self</span><span class="p">,</span> <span class="n">arr</span><span class="p">:</span> <span class="n">zarr</span><span class="o">.</span><span class="n">Array</span><span class="p">,</span> <span class="n">scale_factors</span><span class="p">:</span> <span class="n">Tuple</span><span class="p">[</span><span class="nb">float</span><span class="p">,</span> <span class="o">...</span><span class="p">]</span>
     <span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Load and downsample a zarr array in chunks to reduce memory usage.</span>
 
 <span class="sd">        Args:</span>
@@ -473,13 +527,13 @@
 
 <span class="sd">        Returns:</span>
 <span class="sd">            The downsampled array as a numpy array</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;Loading and downsampling array in chunks with scale factors: </span><span class="si">{</span><span class="n">scale_factors</span><span class="si">}</span><span class="s2">&quot;</span>
+            <span class="sa">f</span><span class="s2">"Loading and downsampling array in chunks with scale factors: </span><span class="si">{</span><span class="n">scale_factors</span><span class="si">}</span><span class="s2">"</span>
         <span class="p">)</span>
 
         <span class="c1"># Calculate output shape after downsampling</span>
-        <span class="c1"># Use round() to match skimage.transform.rescale&#39;s internal output-shape calculation,</span>
+        <span class="c1"># Use round() to match skimage.transform.rescale's internal output-shape calculation,</span>
         <span class="c1"># which avoids off-by-one errors when input_size * scale_factor is a half-integer.</span>
         <span class="n">output_shape</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span>
             <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="n">s</span> <span class="o">*</span> <span class="n">sf</span><span class="p">)))</span> <span class="k">for</span> <span class="n">s</span><span class="p">,</span> <span class="n">sf</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">arr</span><span class="o">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">scale_factors</span><span class="p">)</span>
@@ -497,7 +551,7 @@
         <span class="p">)</span>  <span class="c1"># At least 32 voxels per dimension</span>
 
         <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;Processing with chunk size: </span><span class="si">{</span><span class="n">chunk_size_per_dim</span><span class="si">}</span><span class="s2"> voxels per dimension&quot;</span>
+            <span class="sa">f</span><span class="s2">"Processing with chunk size: </span><span class="si">{</span><span class="n">chunk_size_per_dim</span><span class="si">}</span><span class="s2"> voxels per dimension"</span>
         <span class="p">)</span>
 
         <span class="c1"># Process array in chunks</span>
@@ -520,7 +574,7 @@
                             <span class="n">chunk</span><span class="p">,</span>
                             <span class="n">scale_factors</span><span class="p">,</span>
                             <span class="n">order</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
-                            <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;constant&quot;</span><span class="p">,</span>
+                            <span class="n">mode</span><span class="o">=</span><span class="s2">"constant"</span><span class="p">,</span>
                             <span class="n">preserve_range</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                         <span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">chunk</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
                     <span class="k">else</span><span class="p">:</span>
@@ -530,10 +584,10 @@
                             <span class="n">chunk</span><span class="p">,</span>
                             <span class="n">scale_factors</span><span class="p">,</span>
                             <span class="n">order</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
-                            <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;constant&quot;</span><span class="p">,</span>
+                            <span class="n">mode</span><span class="o">=</span><span class="s2">"constant"</span><span class="p">,</span>
                             <span class="n">preserve_range</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                         <span class="p">)</span>
-                        <span class="c1"># Don&#39;t threshold here, will be done at the end</span>
+                        <span class="c1"># Don't threshold here, will be done at the end</span>
 
                     <span class="c1"># Calculate output position</span>
                     <span class="c1"># scale_factors represents the ratio of dimensions (output_size / input_size)</span>
@@ -568,24 +622,24 @@
         <span class="k">return</span> <span class="n">output</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_load_source_array</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Returns (image, input_voxel_size, input_translation, already_downsampled)</span>
 <span class="sd">        where image is a numpy array and already_downsampled indicates if chunked downsampling was applied.</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="k">try</span><span class="p">:</span>
-            <span class="n">ds</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="p">),</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;r&quot;</span><span class="p">)</span>
+            <span class="n">ds</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="p">),</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"r"</span><span class="p">)</span>
         <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Failed to open zarr at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;Ensure the path points to a valid zarr array or group. &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span>
+                <span class="sa">f</span><span class="s2">"Failed to open zarr at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. "</span>
+                <span class="sa">f</span><span class="s2">"Ensure the path points to a valid zarr array or group. "</span>
+                <span class="sa">f</span><span class="s2">"Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span>
             <span class="p">)</span>
 
-        <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Loading from </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">ds</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Loading from </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">, type: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">ds</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
         <span class="c1"># OME-NGFF multiscale</span>
-        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="n">zarr</span><span class="o">.</span><span class="n">Group</span><span class="p">)</span> <span class="ow">and</span> <span class="s2">&quot;multiscales&quot;</span> <span class="ow">in</span> <span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="p">:</span>
-            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Detected OME-NGFF multiscale format at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="n">zarr</span><span class="o">.</span><span class="n">Group</span><span class="p">)</span> <span class="ow">and</span> <span class="s2">"multiscales"</span> <span class="ow">in</span> <span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="p">:</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Detected OME-NGFF multiscale format at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
             <span class="k">try</span><span class="p">:</span>
                 <span class="n">img</span> <span class="o">=</span> <span class="n">CellMapImage</span><span class="p">(</span>
                     <span class="n">path</span><span class="o">=</span><span class="nb">str</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="p">),</span>
@@ -594,7 +648,7 @@
                     <span class="n">target_voxel_shape</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">target_shape</span><span class="p">,</span>
                     <span class="n">pad</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                     <span class="n">pad_value</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">pad_value</span><span class="p">,</span>
-                    <span class="n">interpolation</span><span class="o">=</span><span class="s2">&quot;nearest&quot;</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_is_instance</span><span class="p">()</span> <span class="k">else</span> <span class="s2">&quot;linear&quot;</span><span class="p">,</span>
+                    <span class="n">interpolation</span><span class="o">=</span><span class="s2">"nearest"</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_is_instance</span><span class="p">()</span> <span class="k">else</span> <span class="s2">"linear"</span><span class="p">,</span>
                 <span class="p">)</span>
                 <span class="n">level</span> <span class="o">=</span> <span class="n">img</span><span class="o">.</span><span class="n">_level_info</span><span class="p">[</span><span class="n">img</span><span class="o">.</span><span class="n">scale_level</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
                 <span class="n">level_path</span> <span class="o">=</span> <span class="n">UPath</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="p">)</span> <span class="o">/</span> <span class="n">level</span>
@@ -602,16 +656,16 @@
                 <span class="c1"># Extract input voxel size and translation from multiscales metadata</span>
                 <span class="n">input_voxel_size</span> <span class="o">=</span> <span class="kc">None</span>
                 <span class="n">input_translation</span> <span class="o">=</span> <span class="kc">None</span>
-                <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">&quot;multiscales&quot;</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;datasets&quot;</span><span class="p">]:</span>
-                    <span class="k">if</span> <span class="n">d</span><span class="p">[</span><span class="s2">&quot;path&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="n">level</span><span class="p">:</span>
-                        <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;coordinateTransformations&quot;</span><span class="p">,</span> <span class="p">[]):</span>
-                            <span class="k">if</span> <span class="n">t</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;type&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;scale&quot;</span><span class="p">:</span>
-                                <span class="n">input_voxel_size</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">&quot;scale&quot;</span><span class="p">])</span>
-                            <span class="k">elif</span> <span class="n">t</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;type&quot;</span><span class="p">)</span> <span class="o">==</span> <span class="s2">&quot;translation&quot;</span><span class="p">:</span>
-                                <span class="n">input_translation</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">&quot;translation&quot;</span><span class="p">])</span>
+                <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">"multiscales"</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">"datasets"</span><span class="p">]:</span>
+                    <span class="k">if</span> <span class="n">d</span><span class="p">[</span><span class="s2">"path"</span><span class="p">]</span> <span class="o">==</span> <span class="n">level</span><span class="p">:</span>
+                        <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"coordinateTransformations"</span><span class="p">,</span> <span class="p">[]):</span>
+                            <span class="k">if</span> <span class="n">t</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"type"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"scale"</span><span class="p">:</span>
+                                <span class="n">input_voxel_size</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">"scale"</span><span class="p">])</span>
+                            <span class="k">elif</span> <span class="n">t</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"type"</span><span class="p">)</span> <span class="o">==</span> <span class="s2">"translation"</span><span class="p">:</span>
+                                <span class="n">input_translation</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">t</span><span class="p">[</span><span class="s2">"translation"</span><span class="p">])</span>
                         <span class="k">break</span>
 
-                <span class="n">arr</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">level_path</span><span class="p">),</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;r&quot;</span><span class="p">)</span>
+                <span class="n">arr</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">level_path</span><span class="p">),</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"r"</span><span class="p">)</span>
                 <span class="n">ratio</span><span class="p">,</span> <span class="n">estimated_memory_mb</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_check_size_ratio</span><span class="p">(</span><span class="n">arr</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
                 <span class="n">use_chunked</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_should_use_chunked_loading</span><span class="p">(</span>
                     <span class="n">ratio</span><span class="p">,</span> <span class="n">estimated_memory_mb</span>
@@ -626,8 +680,8 @@
                     <span class="k">if</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">in_vs</span><span class="p">,</span> <span class="n">tgt_vs</span><span class="p">):</span>
                         <span class="n">scale_factors</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">in_vs</span> <span class="o">/</span> <span class="n">tgt_vs</span><span class="p">)</span>
                         <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span>
-                            <span class="sa">f</span><span class="s2">&quot;Using chunked loading for large OME-NGFF array &quot;</span>
-                            <span class="sa">f</span><span class="s2">&quot;(</span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB, scale </span><span class="si">{</span><span class="n">scale_factors</span><span class="si">}</span><span class="s2">)&quot;</span>
+                            <span class="sa">f</span><span class="s2">"Using chunked loading for large OME-NGFF array "</span>
+                            <span class="sa">f</span><span class="s2">"(</span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB, scale </span><span class="si">{</span><span class="n">scale_factors</span><span class="si">}</span><span class="s2">)"</span>
                         <span class="p">)</span>
                         <span class="n">image</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_load_array_chunked</span><span class="p">(</span><span class="n">arr</span><span class="p">,</span> <span class="n">scale_factors</span><span class="p">)</span>
                         <span class="k">return</span> <span class="p">(</span>
@@ -645,8 +699,8 @@
                     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">ratios</span> <span class="o">&gt;=</span> <span class="mf">1.0</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">ratios</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">):</span>
                         <span class="n">scale_factors</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">ratios</span><span class="p">)</span>
                         <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
-                            <span class="sa">f</span><span class="s2">&quot;No voxel_size metadata for OME-NGFF level at </span><span class="si">{</span><span class="n">level_path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                            <span class="sa">f</span><span class="s2">&quot;Inferring downsampling from shape ratio </span><span class="si">{</span><span class="n">ratios</span><span class="si">}</span><span class="s2">.&quot;</span>
+                            <span class="sa">f</span><span class="s2">"No voxel_size metadata for OME-NGFF level at </span><span class="si">{</span><span class="n">level_path</span><span class="si">}</span><span class="s2">. "</span>
+                            <span class="sa">f</span><span class="s2">"Inferring downsampling from shape ratio </span><span class="si">{</span><span class="n">ratios</span><span class="si">}</span><span class="s2">."</span>
                         <span class="p">)</span>
                         <span class="n">image</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_load_array_chunked</span><span class="p">(</span><span class="n">arr</span><span class="p">,</span> <span class="n">scale_factors</span><span class="p">)</span>
                         <span class="k">return</span> <span class="p">(</span>
@@ -665,13 +719,13 @@
                 <span class="p">)</span>
             <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
                 <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;Failed to load OME-NGFF multiscale data from </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                    <span class="sa">f</span><span class="s2">&quot;Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span>
+                    <span class="sa">f</span><span class="s2">"Failed to load OME-NGFF multiscale data from </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. "</span>
+                    <span class="sa">f</span><span class="s2">"Error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span>
                 <span class="p">)</span>
 
         <span class="c1"># Non-OME group multiscale OR single-scale array with attrs</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="n">zarr</span><span class="o">.</span><span class="n">Group</span><span class="p">):</span>
-            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Detected zarr Group (non-OME) at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Detected zarr Group (non-OME) at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
             <span class="c1"># If this group directly contains the label array (common): path points at an array node</span>
             <span class="c1"># zarr.open on an array path usually returns an Array, not Group. If we got Group, pick a level.</span>
             <span class="k">try</span><span class="p">:</span>
@@ -684,7 +738,7 @@
 
                 <span class="k">if</span> <span class="n">use_chunked</span> <span class="ow">and</span> <span class="n">vs</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
                     <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span>
-                        <span class="sa">f</span><span class="s2">&quot;Using chunked loading for large non-OME array (</span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB)&quot;</span>
+                        <span class="sa">f</span><span class="s2">"Using chunked loading for large non-OME array (</span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB)"</span>
                     <span class="p">)</span>
                     <span class="c1"># Calculate scale factors for downsampling</span>
                     <span class="n">in_vs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">vs</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
@@ -716,8 +770,8 @@
                     <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">ratios</span> <span class="o">&gt;=</span> <span class="mf">1.0</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">ratios</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">):</span>
                         <span class="n">scale_factors</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">ratios</span><span class="p">)</span>
                         <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
-                            <span class="sa">f</span><span class="s2">&quot;No voxel_size metadata at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">. &quot;</span>
-                            <span class="sa">f</span><span class="s2">&quot;Inferring downsampling from shape ratio </span><span class="si">{</span><span class="n">ratios</span><span class="si">}</span><span class="s2">.&quot;</span>
+                            <span class="sa">f</span><span class="s2">"No voxel_size metadata at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">/</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">. "</span>
+                            <span class="sa">f</span><span class="s2">"Inferring downsampling from shape ratio </span><span class="si">{</span><span class="n">ratios</span><span class="si">}</span><span class="s2">."</span>
                         <span class="p">)</span>
                         <span class="n">image</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_load_array_chunked</span><span class="p">(</span><span class="n">arr</span><span class="p">,</span> <span class="n">scale_factors</span><span class="p">)</span>
                         <span class="k">return</span> <span class="n">image</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">target_voxel_size</span><span class="p">,</span> <span class="n">tr</span><span class="p">,</span> <span class="kc">True</span>
@@ -729,34 +783,34 @@
                     <span class="k">return</span> <span class="n">image</span><span class="p">,</span> <span class="n">vs</span><span class="p">,</span> <span class="n">tr</span><span class="p">,</span> <span class="kc">False</span>
             <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
                 <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;Failed to load from non-OME zarr Group at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                    <span class="sa">f</span><span class="s2">&quot;Expected to find resolution levels (e.g., &#39;s0&#39;, &#39;s1&#39;) with voxel_size metadata, &quot;</span>
-                    <span class="sa">f</span><span class="s2">&quot;but encountered an error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span>
+                    <span class="sa">f</span><span class="s2">"Failed to load from non-OME zarr Group at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. "</span>
+                    <span class="sa">f</span><span class="s2">"Expected to find resolution levels (e.g., 's0', 's1') with voxel_size metadata, "</span>
+                    <span class="sa">f</span><span class="s2">"but encountered an error: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span>
                 <span class="p">)</span>
 
         <span class="c1"># Single-scale zarr array</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="n">zarr</span><span class="o">.</span><span class="n">Array</span><span class="p">):</span>
-            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Detected single-scale zarr Array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Detected single-scale zarr Array at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
             <span class="n">ratio</span><span class="p">,</span> <span class="n">estimated_memory_mb</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_check_size_ratio</span><span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
             <span class="n">vs</span> <span class="o">=</span> <span class="n">_parse_voxel_size</span><span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="p">)</span>
             <span class="n">tr</span> <span class="o">=</span> <span class="n">_parse_translation</span><span class="p">(</span><span class="n">ds</span><span class="o">.</span><span class="n">attrs</span><span class="p">)</span>
 
             <span class="k">if</span> <span class="n">vs</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;No voxel_size metadata found at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                    <span class="sa">f</span><span class="s2">&quot;Will attempt to match by shape only, which may produce incorrect alignment.&quot;</span>
+                    <span class="sa">f</span><span class="s2">"No voxel_size metadata found at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. "</span>
+                    <span class="sa">f</span><span class="s2">"Will attempt to match by shape only, which may produce incorrect alignment."</span>
                 <span class="p">)</span>
             <span class="k">if</span> <span class="n">tr</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;No translation metadata found at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                    <span class="sa">f</span><span class="s2">&quot;Assuming zero offset, which may produce incorrect alignment.&quot;</span>
+                    <span class="sa">f</span><span class="s2">"No translation metadata found at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. "</span>
+                    <span class="sa">f</span><span class="s2">"Assuming zero offset, which may produce incorrect alignment."</span>
                 <span class="p">)</span>
 
             <span class="n">use_chunked</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_should_use_chunked_loading</span><span class="p">(</span><span class="n">ratio</span><span class="p">,</span> <span class="n">estimated_memory_mb</span><span class="p">)</span>
 
             <span class="k">if</span> <span class="n">use_chunked</span> <span class="ow">and</span> <span class="n">vs</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
                 <span class="n">logger</span><span class="o">.</span><span class="n">info</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;Using chunked loading for large single-scale array (</span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB)&quot;</span>
+                    <span class="sa">f</span><span class="s2">"Using chunked loading for large single-scale array (</span><span class="si">{</span><span class="n">estimated_memory_mb</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2"> MB)"</span>
                 <span class="p">)</span>
                 <span class="c1"># Calculate scale factors for downsampling</span>
                 <span class="n">in_vs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">vs</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
@@ -786,8 +840,8 @@
                 <span class="k">if</span> <span class="n">np</span><span class="o">.</span><span class="n">all</span><span class="p">(</span><span class="n">ratios</span> <span class="o">&gt;=</span> <span class="mf">1.0</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">ratios</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">):</span>
                     <span class="n">scale_factors</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="n">ratios</span><span class="p">)</span>
                     <span class="n">logger</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span>
-                        <span class="sa">f</span><span class="s2">&quot;No voxel_size metadata at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. &quot;</span>
-                        <span class="sa">f</span><span class="s2">&quot;Inferring downsampling from shape ratio </span><span class="si">{</span><span class="n">ratios</span><span class="si">}</span><span class="s2">.&quot;</span>
+                        <span class="sa">f</span><span class="s2">"No voxel_size metadata at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">. "</span>
+                        <span class="sa">f</span><span class="s2">"Inferring downsampling from shape ratio </span><span class="si">{</span><span class="n">ratios</span><span class="si">}</span><span class="s2">."</span>
                     <span class="p">)</span>
                     <span class="n">image</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_load_array_chunked</span><span class="p">(</span><span class="n">ds</span><span class="p">,</span> <span class="n">scale_factors</span><span class="p">)</span>
                     <span class="k">return</span> <span class="n">image</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">target_voxel_size</span><span class="p">,</span> <span class="n">tr</span><span class="p">,</span> <span class="kc">True</span>
@@ -798,14 +852,14 @@
                 <span class="n">image</span> <span class="o">=</span> <span class="n">ds</span><span class="p">[:]</span>
                 <span class="k">return</span> <span class="n">image</span><span class="p">,</span> <span class="n">vs</span><span class="p">,</span> <span class="n">tr</span><span class="p">,</span> <span class="kc">False</span>
 
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Unsupported zarr node type at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">ds</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Unsupported zarr node type at </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">path</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">ds</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <div class="viewcode-block" id="MatchedCrop.load_aligned">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.matched_crop.MatchedCrop.load_aligned">[docs]</a>
     <span class="k">def</span><span class="w"> </span><span class="nf">load_aligned</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""</span>
 <span class="sd">        Return full aligned volume in target space (target_shape).</span>
-<span class="sd">        &quot;&quot;&quot;</span>
+<span class="sd">        """</span>
         <span class="n">tgt_vs</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_voxel_size</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
         <span class="n">tgt_shape</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">x</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">target_shape</span><span class="p">)</span>
         <span class="n">tgt_tr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">target_translation</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
@@ -832,7 +886,7 @@
                         <span class="n">image</span><span class="p">,</span>
                         <span class="n">scale_factors</span><span class="p">,</span>
                         <span class="n">order</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span>
-                        <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;constant&quot;</span><span class="p">,</span>
+                        <span class="n">mode</span><span class="o">=</span><span class="s2">"constant"</span><span class="p">,</span>
                         <span class="n">preserve_range</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                     <span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="n">image</span><span class="o">.</span><span class="n">dtype</span><span class="p">)</span>
                 <span class="k">else</span><span class="p">:</span>
@@ -842,7 +896,7 @@
                         <span class="n">image</span><span class="p">,</span>
                         <span class="n">scale_factors</span><span class="p">,</span>
                         <span class="n">order</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>
-                        <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;constant&quot;</span><span class="p">,</span>
+                        <span class="n">mode</span><span class="o">=</span><span class="s2">"constant"</span><span class="p">,</span>
                         <span class="n">preserve_range</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                     <span class="p">)</span>
                     <span class="n">image</span> <span class="o">=</span> <span class="n">imgf</span> <span class="o">&gt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">semantic_threshold</span>
@@ -959,8 +1013,8 @@ By Jeff Rhoades, Emma Avetissian, Davis Vann Bennett, Marwan Zouinkhi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

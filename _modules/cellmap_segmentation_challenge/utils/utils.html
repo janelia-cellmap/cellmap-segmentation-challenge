@@ -26,44 +26,51 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=15603566" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cellmap_segmentation_challenge/utils/utils';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://raw.githubusercontent.com/janelia-cellmap/cellmap-data/main/docs/source/_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -89,7 +96,47 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -233,11 +280,18 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -297,18 +351,18 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_disk</span><span class="p">(</span><span class="n">radius</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Binary disk structuring element.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Binary disk structuring element."""</span>
     <span class="n">r</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">radius</span><span class="p">)</span>
     <span class="n">y</span><span class="p">,</span> <span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">ogrid</span><span class="p">[</span><span class="o">-</span><span class="n">r</span> <span class="p">:</span> <span class="n">r</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="o">-</span><span class="n">r</span> <span class="p">:</span> <span class="n">r</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span>
     <span class="k">return</span> <span class="p">(</span><span class="n">x</span> <span class="o">*</span> <span class="n">x</span> <span class="o">+</span> <span class="n">y</span> <span class="o">*</span> <span class="n">y</span><span class="p">)</span> <span class="o">&lt;=</span> <span class="n">r</span> <span class="o">*</span> <span class="n">r</span>
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_boundary_bands</span><span class="p">(</span><span class="n">G</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">band</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">connectivity</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">1</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Returns:</span>
 <span class="sd">      inner_band: pixels in G near boundary (preferred FN removal candidates)</span>
 <span class="sd">      outer_band: pixels outside G near boundary (preferred FP addition candidates)</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">G</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">bool</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">band</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
         <span class="n">inner</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
@@ -330,7 +384,7 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_sample_indices</span><span class="p">(</span><span class="n">mask</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">rng</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">Generator</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Uniformly sample k True locations (flat indices) without replacement.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Uniformly sample k True locations (flat indices) without replacement."""</span>
     <span class="n">idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">mask</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;=</span> <span class="mi">0</span> <span class="ow">or</span> <span class="n">idx</span><span class="o">.</span><span class="n">size</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([],</span> <span class="n">dtype</span><span class="o">=</span><span class="n">np</span><span class="o">.</span><span class="n">int64</span><span class="p">)</span>
@@ -346,10 +400,10 @@
     <span class="n">blob_radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">8</span><span class="p">,</span>
     <span class="n">n_seeds</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">6</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Adds &#39;blob-like&#39; FP pixels by planting random seeds and dilating them.</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Adds 'blob-like' FP pixels by planting random seeds and dilating them.</span>
 <span class="sd">    Returns how many pixels were actually added.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="n">add_k</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
         <span class="k">return</span> <span class="mi">0</span>
     <span class="n">cand_idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">candidate</span><span class="p">)</span>
@@ -393,10 +447,10 @@
     <span class="n">blob_radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">8</span><span class="p">,</span>
     <span class="n">n_seeds</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">6</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Removes &#39;blob-like&#39; FN pixels by planting seeds inside candidate and dilating them.</span>
+<span class="w">    </span><span class="sd">"""</span>
+<span class="sd">    Removes 'blob-like' FN pixels by planting seeds inside candidate and dilating them.</span>
 <span class="sd">    Returns how many pixels were actually removed.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="n">rem_k</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">:</span>
         <span class="k">return</span> <span class="mi">0</span>
     <span class="n">cand_idx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">candidate</span><span class="p">)</span>
@@ -436,13 +490,13 @@
     <span class="n">target_iou</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
     <span class="n">p_fn</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">,</span>
     <span class="n">band</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">3</span><span class="p">,</span>
-    <span class="n">style</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;ring&quot;</span><span class="p">,</span>  <span class="c1"># &quot;ring&quot; or &quot;blob&quot;</span>
+    <span class="n">style</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"ring"</span><span class="p">,</span>  <span class="c1"># "ring" or "blob"</span>
     <span class="n">blob_radius</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">8</span><span class="p">,</span>
     <span class="n">blob_seeds</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">6</span><span class="p">,</span>
     <span class="n">rng</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">Generator</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
     <span class="n">max_tries</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">4000</span><span class="p">,</span>
 <span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Make a perturbed mask P from ground-truth G with approx target IoU, using spatially realistic errors.</span>
 
 <span class="sd">    Construction:</span>
@@ -452,7 +506,7 @@
 
 <span class="sd">    Exact-count IoU relationship (counts):</span>
 <span class="sd">      IoU = (g - r) / (g + a)</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
 
     <span class="k">if</span> <span class="n">rng</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">()</span>
@@ -460,9 +514,9 @@
     <span class="n">G</span> <span class="o">=</span> <span class="n">G</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">bool</span><span class="p">)</span>
     <span class="n">g</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">G</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
     <span class="k">if</span> <span class="n">g</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Ground-truth mask is empty; cannot target IoU reliably.&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Ground-truth mask is empty; cannot target IoU reliably."</span><span class="p">)</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mf">0.0</span> <span class="o">&lt;</span> <span class="n">target_iou</span> <span class="o">&lt;=</span> <span class="mf">1.0</span><span class="p">):</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;target_iou must be in (0, 1].&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"target_iou must be in (0, 1]."</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">target_iou</span> <span class="o">==</span> <span class="mf">1.0</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">G</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
 
@@ -490,7 +544,7 @@
 
     <span class="k">if</span> <span class="n">best</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span>
-            <span class="s2">&quot;Could not find feasible (FN removals r, FP adds a). Try different target_iou.&quot;</span>
+            <span class="s2">"Could not find feasible (FN removals r, FP adds a). Try different target_iou."</span>
         <span class="p">)</span>
 
     <span class="n">r</span><span class="p">,</span> <span class="n">a</span> <span class="o">=</span> <span class="n">best</span>
@@ -505,7 +559,7 @@
     <span class="n">outer_cand</span> <span class="o">=</span> <span class="n">outer_band</span> <span class="k">if</span> <span class="n">outer_band</span><span class="o">.</span><span class="n">any</span><span class="p">()</span> <span class="k">else</span> <span class="p">(</span><span class="o">~</span><span class="n">G</span><span class="p">)</span>
 
     <span class="c1"># --- Apply FN removals ---</span>
-    <span class="k">if</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">&quot;ring&quot;</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">"ring"</span><span class="p">:</span>
         <span class="c1"># remove from inner band first</span>
         <span class="n">rem_idx</span> <span class="o">=</span> <span class="n">_sample_indices</span><span class="p">(</span><span class="n">inner_cand</span> <span class="o">&amp;</span> <span class="n">P</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
         <span class="n">P</span><span class="o">.</span><span class="n">flat</span><span class="p">[</span><span class="n">rem_idx</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>
@@ -516,20 +570,20 @@
             <span class="n">rem2</span> <span class="o">=</span> <span class="n">_sample_indices</span><span class="p">(</span><span class="n">G</span> <span class="o">&amp;</span> <span class="n">P</span><span class="p">,</span> <span class="n">remaining</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
             <span class="n">P</span><span class="o">.</span><span class="n">flat</span><span class="p">[</span><span class="n">rem2</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>
 
-    <span class="k">elif</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">&quot;blob&quot;</span><span class="p">:</span>
+    <span class="k">elif</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">"blob"</span><span class="p">:</span>
         <span class="n">removed</span> <span class="o">=</span> <span class="n">_remove_blob</span><span class="p">(</span>
             <span class="n">P</span><span class="p">,</span> <span class="n">inner_cand</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">rng</span><span class="p">,</span> <span class="n">blob_radius</span><span class="o">=</span><span class="n">blob_radius</span><span class="p">,</span> <span class="n">n_seeds</span><span class="o">=</span><span class="n">blob_seeds</span>
         <span class="p">)</span>
         <span class="n">remaining</span> <span class="o">=</span> <span class="n">r</span> <span class="o">-</span> <span class="n">removed</span>
         <span class="k">if</span> <span class="n">remaining</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
-            <span class="c1"># finish by ring-like sampling if blobs didn&#39;t hit exact count</span>
+            <span class="c1"># finish by ring-like sampling if blobs didn't hit exact count</span>
             <span class="n">rem_idx</span> <span class="o">=</span> <span class="n">_sample_indices</span><span class="p">((</span><span class="n">G</span> <span class="o">&amp;</span> <span class="n">P</span><span class="p">),</span> <span class="n">remaining</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
             <span class="n">P</span><span class="o">.</span><span class="n">flat</span><span class="p">[</span><span class="n">rem_idx</span><span class="p">]</span> <span class="o">=</span> <span class="kc">False</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;style must be &#39;ring&#39; or &#39;blob&#39;&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"style must be 'ring' or 'blob'"</span><span class="p">)</span>
 
     <span class="c1"># --- Apply FP additions ---</span>
-    <span class="k">if</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">&quot;ring&quot;</span><span class="p">:</span>
+    <span class="k">if</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">"ring"</span><span class="p">:</span>
         <span class="n">add_idx</span> <span class="o">=</span> <span class="n">_sample_indices</span><span class="p">(</span><span class="n">outer_cand</span> <span class="o">&amp;</span> <span class="p">(</span><span class="o">~</span><span class="n">P</span><span class="p">),</span> <span class="n">a</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
         <span class="n">P</span><span class="o">.</span><span class="n">flat</span><span class="p">[</span><span class="n">add_idx</span><span class="p">]</span> <span class="o">=</span> <span class="kc">True</span>
 
@@ -538,7 +592,7 @@
             <span class="n">add2</span> <span class="o">=</span> <span class="n">_sample_indices</span><span class="p">((</span><span class="o">~</span><span class="n">G</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="o">~</span><span class="n">P</span><span class="p">),</span> <span class="n">remaining</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
             <span class="n">P</span><span class="o">.</span><span class="n">flat</span><span class="p">[</span><span class="n">add2</span><span class="p">]</span> <span class="o">=</span> <span class="kc">True</span>
 
-    <span class="k">elif</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">&quot;blob&quot;</span><span class="p">:</span>
+    <span class="k">elif</span> <span class="n">style</span> <span class="o">==</span> <span class="s2">"blob"</span><span class="p">:</span>
         <span class="n">added</span> <span class="o">=</span> <span class="n">_add_blob</span><span class="p">(</span>
             <span class="n">P</span><span class="p">,</span> <span class="n">outer_cand</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">rng</span><span class="p">,</span> <span class="n">blob_radius</span><span class="o">=</span><span class="n">blob_radius</span><span class="p">,</span> <span class="n">n_seeds</span><span class="o">=</span><span class="n">blob_seeds</span>
         <span class="p">)</span>
@@ -550,13 +604,13 @@
     <span class="c1"># (Optional) return counts for debugging</span>
     <span class="n">achieved</span> <span class="o">=</span> <span class="n">iou</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">P</span><span class="p">)</span>
     <span class="n">info</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s2">&quot;target_iou&quot;</span><span class="p">:</span> <span class="n">target_iou</span><span class="p">,</span>
-        <span class="s2">&quot;achieved_iou&quot;</span><span class="p">:</span> <span class="n">achieved</span><span class="p">,</span>
-        <span class="s2">&quot;g&quot;</span><span class="p">:</span> <span class="n">g</span><span class="p">,</span>
-        <span class="s2">&quot;fn_removed_r&quot;</span><span class="p">:</span> <span class="n">r</span><span class="p">,</span>
-        <span class="s2">&quot;fp_added_a&quot;</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span>
-        <span class="s2">&quot;band&quot;</span><span class="p">:</span> <span class="n">band</span><span class="p">,</span>
-        <span class="s2">&quot;style&quot;</span><span class="p">:</span> <span class="n">style</span><span class="p">,</span>
+        <span class="s2">"target_iou"</span><span class="p">:</span> <span class="n">target_iou</span><span class="p">,</span>
+        <span class="s2">"achieved_iou"</span><span class="p">:</span> <span class="n">achieved</span><span class="p">,</span>
+        <span class="s2">"g"</span><span class="p">:</span> <span class="n">g</span><span class="p">,</span>
+        <span class="s2">"fn_removed_r"</span><span class="p">:</span> <span class="n">r</span><span class="p">,</span>
+        <span class="s2">"fp_added_a"</span><span class="p">:</span> <span class="n">a</span><span class="p">,</span>
+        <span class="s2">"band"</span><span class="p">:</span> <span class="n">band</span><span class="p">,</span>
+        <span class="s2">"style"</span><span class="p">:</span> <span class="n">style</span><span class="p">,</span>
     <span class="p">}</span>
     <span class="k">return</span> <span class="n">P</span><span class="p">,</span> <span class="n">info</span></div>
 
@@ -565,7 +619,7 @@
 <div class="viewcode-block" id="format_coordinates">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.format_coordinates">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">format_coordinates</span><span class="p">(</span><span class="n">coordinates</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Format the coordinates to a string.</span>
 
 <span class="sd">    Parameters</span>
@@ -577,8 +631,8 @@
 <span class="sd">    -------</span>
 <span class="sd">    str</span>
 <span class="sd">        Formatted string.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
-    <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;[</span><span class="si">{</span><span class="s1">&#39;;&#39;</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="nb">str</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">coordinates</span><span class="p">])</span><span class="si">}</span><span class="s2">]&quot;</span></div>
+<span class="sd">    """</span>
+    <span class="k">return</span> <span class="sa">f</span><span class="s2">"[</span><span class="si">{</span><span class="s1">';'</span><span class="o">.</span><span class="n">join</span><span class="p">([</span><span class="nb">str</span><span class="p">(</span><span class="n">c</span><span class="p">)</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">c</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">coordinates</span><span class="p">])</span><span class="si">}</span><span class="s2">]"</span></div>
 
 
 
@@ -586,11 +640,11 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.construct_test_crop_manifest">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">construct_test_crop_manifest</span><span class="p">(</span>
     <span class="n">path_root</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
-    <span class="n">search_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;</span><span class="si">{path_root}</span><span class="s2">/</span><span class="si">{dataset}</span><span class="s2">/groundtruth.zarr/</span><span class="si">{crop}</span><span class="s2">/</span><span class="si">{label}</span><span class="s2">&quot;</span><span class="p">,</span>
-    <span class="n">write_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="p">(</span><span class="n">UPath</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">&quot;test_crop_manifest.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">,</span>
+    <span class="n">search_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"</span><span class="si">{path_root}</span><span class="s2">/</span><span class="si">{dataset}</span><span class="s2">/groundtruth.zarr/</span><span class="si">{crop}</span><span class="s2">/</span><span class="si">{label}</span><span class="s2">"</span><span class="p">,</span>
+    <span class="n">write_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="p">(</span><span class="n">UPath</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span> <span class="o">/</span> <span class="s2">"test_crop_manifest.csv"</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">,</span>
     <span class="n">verbose</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span> <span class="o">|</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Construct a manifest file for testing crops from a given path.</span>
 
 <span class="sd">    Parameters</span>
@@ -598,37 +652,37 @@
 <span class="sd">    path_root : str</span>
 <span class="sd">        Path to the directory containing the datasets.</span>
 <span class="sd">    search_path : str, optional</span>
-<span class="sd">        Format string to search for the crops. The default is &quot;{path_root}/{dataset}/groundtruth.zarr/{crop}/{label}&quot;. The function assumes that the keys appear in the file tree in the following order: 1) &quot;path_root&quot;, 2) &quot;dataset&quot;, 3) &quot;crop&quot;, 4) &quot;label&quot;</span>
+<span class="sd">        Format string to search for the crops. The default is "{path_root}/{dataset}/groundtruth.zarr/{crop}/{label}". The function assumes that the keys appear in the file tree in the following order: 1) "path_root", 2) "dataset", 3) "crop", 4) "label"</span>
 <span class="sd">    write_path : str, optional</span>
-<span class="sd">        Path to write the manifest file. The default is &quot;test_crop_manifest.csv&quot;.</span>
+<span class="sd">        Path to write the manifest file. The default is "test_crop_manifest.csv".</span>
 <span class="sd">    verbose : bool, optional</span>
 <span class="sd">        Print verbose output. The default is False.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="c1"># Get the tested classes</span>
     <span class="n">tested_classes</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span><span class="n">get_tested_classes</span><span class="p">())</span>
 
     <span class="c1"># Construct the manifest</span>
     <span class="n">manifest</span> <span class="o">=</span> <span class="p">[</span>
-        <span class="s2">&quot;crop_name,dataset,class_label,voxel_size,translation,shape&quot;</span><span class="p">,</span>
+        <span class="s2">"crop_name,dataset,class_label,voxel_size,translation,shape"</span><span class="p">,</span>
     <span class="p">]</span>
 
     <span class="c1"># Get datasets</span>
     <span class="n">datasets</span> <span class="o">=</span> <span class="p">[</span>
         <span class="n">d</span><span class="o">.</span><span class="n">name</span>
         <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">UPath</span><span class="p">(</span>
-            <span class="n">search_path</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{dataset}</span><span class="s2">&quot;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">path_root</span><span class="o">=</span><span class="n">path_root</span><span class="p">)</span>
+            <span class="n">search_path</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"</span><span class="si">{dataset}</span><span class="s2">"</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">path_root</span><span class="o">=</span><span class="n">path_root</span><span class="p">)</span>
         <span class="p">)</span><span class="o">.</span><span class="n">iterdir</span><span class="p">()</span>
         <span class="k">if</span> <span class="n">d</span><span class="o">.</span><span class="n">is_dir</span><span class="p">()</span>
     <span class="p">]</span>
 
     <span class="k">for</span> <span class="n">dataset</span> <span class="ow">in</span> <span class="n">datasets</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Processing dataset: </span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Processing dataset: </span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
         <span class="c1"># Get crops</span>
         <span class="n">crops</span> <span class="o">=</span> <span class="p">[</span>
             <span class="n">d</span><span class="o">.</span><span class="n">name</span>
             <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">UPath</span><span class="p">(</span>
-                <span class="n">search_path</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{crop}</span><span class="s2">&quot;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
+                <span class="n">search_path</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"</span><span class="si">{crop}</span><span class="s2">"</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
                     <span class="n">path_root</span><span class="o">=</span><span class="n">path_root</span><span class="p">,</span> <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span>
                 <span class="p">)</span>
             <span class="p">)</span><span class="o">.</span><span class="n">iterdir</span><span class="p">()</span>
@@ -636,14 +690,14 @@
         <span class="p">]</span>
         <span class="k">for</span> <span class="n">crop</span> <span class="ow">in</span> <span class="n">crops</span><span class="p">:</span>
             <span class="k">if</span> <span class="n">verbose</span><span class="p">:</span>
-                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\t</span><span class="s2">Processing crop: </span><span class="si">{</span><span class="n">crop</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+                <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\t</span><span class="s2">Processing crop: </span><span class="si">{</span><span class="n">crop</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
             <span class="c1"># Get labels in crop</span>
             <span class="n">had_classes</span> <span class="o">=</span> <span class="nb">set</span><span class="p">(</span>
                 <span class="p">[</span>
                     <span class="n">d</span><span class="o">.</span><span class="n">name</span>
                     <span class="k">for</span> <span class="n">d</span> <span class="ow">in</span> <span class="n">UPath</span><span class="p">(</span>
-                        <span class="n">search_path</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;</span><span class="si">{label}</span><span class="s2">&quot;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
+                        <span class="n">search_path</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"</span><span class="si">{label}</span><span class="s2">"</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
                             <span class="n">path_root</span><span class="o">=</span><span class="n">path_root</span><span class="p">,</span> <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span> <span class="n">crop</span><span class="o">=</span><span class="n">crop</span>
                         <span class="p">)</span>
                     <span class="p">)</span><span class="o">.</span><span class="n">iterdir</span><span class="p">()</span>
@@ -656,40 +710,40 @@
 
             <span class="k">for</span> <span class="n">label</span> <span class="ow">in</span> <span class="n">labels</span><span class="p">:</span>
                 <span class="k">if</span> <span class="n">verbose</span><span class="p">:</span>
-                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\t\t</span><span class="s2">Processing label: </span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\t\t</span><span class="s2">Processing label: </span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
                 <span class="c1"># Get the zarr file</span>
                 <span class="n">zarr_file</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span>
                     <span class="n">search_path</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
                         <span class="n">path_root</span><span class="o">=</span><span class="n">path_root</span><span class="p">,</span> <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span> <span class="n">crop</span><span class="o">=</span><span class="n">crop</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">label</span>
                     <span class="p">),</span>
-                    <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;r&quot;</span><span class="p">,</span>
+                    <span class="n">mode</span><span class="o">=</span><span class="s2">"r"</span><span class="p">,</span>
                 <span class="p">)</span>
 
                 <span class="c1"># Get the metadata</span>
-                <span class="n">metadata</span> <span class="o">=</span> <span class="n">zarr_file</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">asdict</span><span class="p">()[</span><span class="s2">&quot;multiscales&quot;</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;datasets&quot;</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span>
-                    <span class="s2">&quot;coordinateTransformations&quot;</span>
+                <span class="n">metadata</span> <span class="o">=</span> <span class="n">zarr_file</span><span class="o">.</span><span class="n">attrs</span><span class="o">.</span><span class="n">asdict</span><span class="p">()[</span><span class="s2">"multiscales"</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span><span class="s2">"datasets"</span><span class="p">][</span><span class="mi">0</span><span class="p">][</span>
+                    <span class="s2">"coordinateTransformations"</span>
                 <span class="p">]</span>
                 <span class="k">for</span> <span class="n">meta</span> <span class="ow">in</span> <span class="n">metadata</span><span class="p">:</span>
-                    <span class="k">if</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;type&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;translation&quot;</span><span class="p">:</span>
-                        <span class="n">translation</span> <span class="o">=</span> <span class="n">format_coordinates</span><span class="p">(</span><span class="n">meta</span><span class="p">[</span><span class="s2">&quot;translation&quot;</span><span class="p">])</span>
-                    <span class="k">elif</span> <span class="n">meta</span><span class="p">[</span><span class="s2">&quot;type&quot;</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;scale&quot;</span><span class="p">:</span>
-                        <span class="n">voxel_size</span> <span class="o">=</span> <span class="n">format_coordinates</span><span class="p">(</span><span class="n">meta</span><span class="p">[</span><span class="s2">&quot;scale&quot;</span><span class="p">])</span>
-                <span class="n">shape</span> <span class="o">=</span> <span class="n">format_coordinates</span><span class="p">(</span><span class="n">zarr_file</span><span class="p">[</span><span class="s2">&quot;s0&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+                    <span class="k">if</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"type"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"translation"</span><span class="p">:</span>
+                        <span class="n">translation</span> <span class="o">=</span> <span class="n">format_coordinates</span><span class="p">(</span><span class="n">meta</span><span class="p">[</span><span class="s2">"translation"</span><span class="p">])</span>
+                    <span class="k">elif</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"type"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"scale"</span><span class="p">:</span>
+                        <span class="n">voxel_size</span> <span class="o">=</span> <span class="n">format_coordinates</span><span class="p">(</span><span class="n">meta</span><span class="p">[</span><span class="s2">"scale"</span><span class="p">])</span>
+                <span class="n">shape</span> <span class="o">=</span> <span class="n">format_coordinates</span><span class="p">(</span><span class="n">zarr_file</span><span class="p">[</span><span class="s2">"s0"</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
                 <span class="n">manifest</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">crop</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;crop&#39;</span><span class="p">,</span><span class="w"> </span><span class="s1">&#39;&#39;</span><span class="p">)</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">voxel_size</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">translation</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span>
+                    <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">crop</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'crop'</span><span class="p">,</span><span class="w"> </span><span class="s1">''</span><span class="p">)</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">label</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">voxel_size</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">translation</span><span class="si">}</span><span class="s2">,</span><span class="si">{</span><span class="n">shape</span><span class="si">}</span><span class="s2">"</span>
                 <span class="p">)</span>
                 <span class="k">if</span> <span class="n">verbose</span><span class="p">:</span>
                     <span class="nb">print</span><span class="p">(</span>
-                        <span class="sa">f</span><span class="s2">&quot;</span><span class="se">\t\t\t</span><span class="s2">Scale: </span><span class="si">{</span><span class="n">voxel_size</span><span class="si">}</span><span class="se">\n\t\t\t</span><span class="s2">Translation: </span><span class="si">{</span><span class="n">translation</span><span class="si">}</span><span class="se">\n\t\t\t</span><span class="s2">Shape: </span><span class="si">{</span><span class="n">shape</span><span class="si">}</span><span class="s2">&quot;</span>
+                        <span class="sa">f</span><span class="s2">"</span><span class="se">\t\t\t</span><span class="s2">Scale: </span><span class="si">{</span><span class="n">voxel_size</span><span class="si">}</span><span class="se">\n\t\t\t</span><span class="s2">Translation: </span><span class="si">{</span><span class="n">translation</span><span class="si">}</span><span class="se">\n\t\t\t</span><span class="s2">Shape: </span><span class="si">{</span><span class="n">shape</span><span class="si">}</span><span class="s2">"</span>
                     <span class="p">)</span>
     <span class="k">if</span> <span class="n">write_path</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">manifest</span>
 
     <span class="c1"># Write the manifest</span>
-    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">write_path</span><span class="p">,</span> <span class="s2">&quot;w&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
-        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">&quot;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">manifest</span><span class="p">))</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">write_path</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+        <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">manifest</span><span class="p">))</span>
 
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Manifest written to: </span><span class="si">{</span><span class="n">write_path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span></div>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Manifest written to: </span><span class="si">{</span><span class="n">write_path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span></div>
 
 
 
@@ -697,11 +751,11 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.construct_truth_dataset">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">construct_truth_dataset</span><span class="p">(</span>
     <span class="n">path_root</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span>
-    <span class="n">search_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;</span><span class="si">{path_root}</span><span class="s2">/</span><span class="si">{dataset}</span><span class="s2">/groundtruth.zarr/</span><span class="si">{crop}</span><span class="s2">/</span><span class="si">{label}</span><span class="s2">&quot;</span><span class="p">,</span>
+    <span class="n">search_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"</span><span class="si">{path_root}</span><span class="s2">/</span><span class="si">{dataset}</span><span class="s2">/groundtruth.zarr/</span><span class="si">{crop}</span><span class="s2">/</span><span class="si">{label}</span><span class="s2">"</span><span class="p">,</span>
     <span class="n">destination</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">TRUTH_PATH</span><span class="p">,</span>
-    <span class="n">write_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;</span><span class="si">{crop}</span><span class="s2">/</span><span class="si">{label}</span><span class="s2">&quot;</span><span class="p">,</span>
+    <span class="n">write_path</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"</span><span class="si">{crop}</span><span class="s2">/</span><span class="si">{label}</span><span class="s2">"</span><span class="p">,</span>
 <span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Construct a consolidated Zarr file for the groundtruth datasets, to use for evaluation.</span>
 
 <span class="sd">    Parameters</span>
@@ -709,12 +763,12 @@
 <span class="sd">    path_root : str</span>
 <span class="sd">        Path to the directory containing the datasets.</span>
 <span class="sd">    search_path : str, optional</span>
-<span class="sd">        Format string to search for the crops. The default is &quot;{path_root}/{dataset}/groundtruth.zarr/{crop}/{label}&quot;. The function assumes that the keys appear in the file tree in the following order: 1) &quot;path_root&quot;, 2) &quot;dataset&quot;, 3) &quot;crop&quot;, 4) &quot;label&quot;</span>
+<span class="sd">        Format string to search for the crops. The default is "{path_root}/{dataset}/groundtruth.zarr/{crop}/{label}". The function assumes that the keys appear in the file tree in the following order: 1) "path_root", 2) "dataset", 3) "crop", 4) "label"</span>
 <span class="sd">    destination : str, optional</span>
-<span class="sd">        Path to write the consolidated Zarr file. The default is &quot;cellmap-segmentation-challenge/data/ground_truth.zarr&quot;.</span>
+<span class="sd">        Path to write the consolidated Zarr file. The default is "cellmap-segmentation-challenge/data/ground_truth.zarr".</span>
 <span class="sd">    write_path : str, optional</span>
-<span class="sd">        Format string to write the crops to within the destination Zarr. The default is &quot;{crop}/{label}&quot;.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">        Format string to write the crops to within the destination Zarr. The default is "{crop}/{label}".</span>
+<span class="sd">    """</span>
     <span class="n">start_time</span> <span class="o">=</span> <span class="n">time</span><span class="p">()</span>
 
     <span class="c1"># Get the test crop manifested</span>
@@ -722,10 +776,10 @@
 
     <span class="c1"># Open the destination Zarr folder</span>
     <span class="k">if</span> <span class="n">UPath</span><span class="p">(</span><span class="n">destination</span><span class="p">)</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
-        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Removing existing ground truth dataset at: </span><span class="si">{</span><span class="n">destination</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Removing existing ground truth dataset at: </span><span class="si">{</span><span class="n">destination</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
         <span class="n">shutil</span><span class="o">.</span><span class="n">rmtree</span><span class="p">(</span><span class="n">destination</span><span class="p">)</span>
-    <span class="c1"># ground_truth = zarr.open_group(destination, mode=&quot;w&quot;)</span>
-    <span class="n">ground_truth</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open_group</span><span class="p">(</span><span class="n">destination</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;a&quot;</span><span class="p">)</span>
+    <span class="c1"># ground_truth = zarr.open_group(destination, mode="w")</span>
+    <span class="n">ground_truth</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open_group</span><span class="p">(</span><span class="n">destination</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"a"</span><span class="p">)</span>
 
     <span class="c1"># Make a pool for parallel processing</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">concurrent.futures</span><span class="w"> </span><span class="kn">import</span> <span class="n">ThreadPoolExecutor</span><span class="p">,</span> <span class="n">as_completed</span>
@@ -735,20 +789,20 @@
     <span class="c1"># Copy the ground truth datasets</span>
     <span class="n">futures</span> <span class="o">=</span> <span class="p">[]</span>
     <span class="n">crops_started</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
-    <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">tqdm</span><span class="p">(</span><span class="n">manifest</span><span class="p">[</span><span class="mi">1</span><span class="p">:],</span> <span class="n">desc</span><span class="o">=</span><span class="s2">&quot;Formatting ground truth...&quot;</span><span class="p">):</span>
-        <span class="n">crop</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">tqdm</span><span class="p">(</span><span class="n">manifest</span><span class="p">[</span><span class="mi">1</span><span class="p">:],</span> <span class="n">desc</span><span class="o">=</span><span class="s2">"Formatting ground truth..."</span><span class="p">):</span>
+        <span class="n">crop</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
         <span class="k">if</span> <span class="n">crop</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">crops_started</span><span class="p">:</span>
             <span class="n">crops_started</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">crop</span><span class="p">)</span>
-            <span class="n">ground_truth</span><span class="o">.</span><span class="n">create_group</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;crop</span><span class="si">{</span><span class="n">crop</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="n">ground_truth</span><span class="o">.</span><span class="n">create_group</span><span class="p">(</span><span class="sa">f</span><span class="s2">"crop</span><span class="si">{</span><span class="n">crop</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
         <span class="n">futures</span><span class="o">.</span><span class="n">append</span><span class="p">(</span>
             <span class="n">pool</span><span class="o">.</span><span class="n">submit</span><span class="p">(</span><span class="n">copy_gt</span><span class="p">,</span> <span class="n">line</span><span class="p">,</span> <span class="n">search_path</span><span class="p">,</span> <span class="n">path_root</span><span class="p">,</span> <span class="n">write_path</span><span class="p">,</span> <span class="n">ground_truth</span><span class="p">)</span>
         <span class="p">)</span>
 
-    <span class="k">for</span> <span class="n">future</span> <span class="ow">in</span> <span class="n">tqdm</span><span class="p">(</span><span class="n">as_completed</span><span class="p">(</span><span class="n">futures</span><span class="p">),</span> <span class="n">total</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">futures</span><span class="p">),</span> <span class="n">desc</span><span class="o">=</span><span class="s2">&quot;Copying...&quot;</span><span class="p">):</span>
+    <span class="k">for</span> <span class="n">future</span> <span class="ow">in</span> <span class="n">tqdm</span><span class="p">(</span><span class="n">as_completed</span><span class="p">(</span><span class="n">futures</span><span class="p">),</span> <span class="n">total</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">futures</span><span class="p">),</span> <span class="n">desc</span><span class="o">=</span><span class="s2">"Copying..."</span><span class="p">):</span>
         <span class="n">future</span><span class="o">.</span><span class="n">result</span><span class="p">()</span>
 
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Ground truth dataset written to: </span><span class="si">{</span><span class="n">destination</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Done in </span><span class="si">{</span><span class="n">time</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">start_time</span><span class="si">}</span><span class="s2">!&quot;</span><span class="p">)</span></div>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Ground truth dataset written to: </span><span class="si">{</span><span class="n">destination</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Done in </span><span class="si">{</span><span class="n">time</span><span class="p">()</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">start_time</span><span class="si">}</span><span class="s2">!"</span><span class="p">)</span></div>
 
 
 
@@ -756,32 +810,32 @@
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.copy_gt">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">copy_gt</span><span class="p">(</span><span class="n">line</span><span class="p">,</span> <span class="n">search_path</span><span class="p">,</span> <span class="n">path_root</span><span class="p">,</span> <span class="n">write_path</span><span class="p">,</span> <span class="n">ground_truth</span><span class="p">):</span>
     <span class="c1"># Get the metadata from the manifest</span>
-    <span class="n">crop</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">class_label</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">,</span> <span class="n">translation</span><span class="p">,</span> <span class="n">shape</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;,&quot;</span><span class="p">)</span>
-    <span class="n">crop_name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;crop</span><span class="si">{</span><span class="n">crop</span><span class="si">}</span><span class="s2">&quot;</span>
-    <span class="n">voxel_size</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">voxel_size</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;;&quot;</span><span class="p">,</span> <span class="s2">&quot;,&quot;</span><span class="p">))</span>
-    <span class="n">translation</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">translation</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;;&quot;</span><span class="p">,</span> <span class="s2">&quot;,&quot;</span><span class="p">))</span>
-    <span class="n">shape</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">shape</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">&quot;;&quot;</span><span class="p">,</span> <span class="s2">&quot;,&quot;</span><span class="p">))</span>
+    <span class="n">crop</span><span class="p">,</span> <span class="n">dataset</span><span class="p">,</span> <span class="n">class_label</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">,</span> <span class="n">translation</span><span class="p">,</span> <span class="n">shape</span> <span class="o">=</span> <span class="n">line</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">","</span><span class="p">)</span>
+    <span class="n">crop_name</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"crop</span><span class="si">{</span><span class="n">crop</span><span class="si">}</span><span class="s2">"</span>
+    <span class="n">voxel_size</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">voxel_size</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">";"</span><span class="p">,</span> <span class="s2">","</span><span class="p">))</span>
+    <span class="n">translation</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">translation</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">";"</span><span class="p">,</span> <span class="s2">","</span><span class="p">))</span>
+    <span class="n">shape</span> <span class="o">=</span> <span class="nb">eval</span><span class="p">(</span><span class="n">shape</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s2">";"</span><span class="p">,</span> <span class="s2">","</span><span class="p">))</span>
 
     <span class="c1"># Open the source ground truth zarr file</span>
     <span class="n">path</span> <span class="o">=</span> <span class="n">search_path</span><span class="o">.</span><span class="n">format</span><span class="p">(</span>
         <span class="n">path_root</span><span class="o">=</span><span class="n">path_root</span><span class="p">,</span> <span class="n">dataset</span><span class="o">=</span><span class="n">dataset</span><span class="p">,</span> <span class="n">crop</span><span class="o">=</span><span class="n">crop_name</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">class_label</span>
     <span class="p">)</span>
-    <span class="n">zarr_file</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">&quot;r&quot;</span><span class="p">)</span>
+    <span class="n">zarr_file</span> <span class="o">=</span> <span class="n">zarr</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">mode</span><span class="o">=</span><span class="s2">"r"</span><span class="p">)</span>
 
     <span class="c1"># Write the dataset to the destination Zarr</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Writing </span><span class="si">{</span><span class="n">write_path</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">crop</span><span class="o">=</span><span class="n">crop_name</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="n">class_label</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Writing </span><span class="si">{</span><span class="n">write_path</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">crop</span><span class="o">=</span><span class="n">crop_name</span><span class="p">,</span><span class="w"> </span><span class="n">label</span><span class="o">=</span><span class="n">class_label</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
     <span class="n">dataset</span> <span class="o">=</span> <span class="n">ground_truth</span><span class="o">.</span><span class="n">create_dataset</span><span class="p">(</span>
         <span class="n">write_path</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="n">crop</span><span class="o">=</span><span class="n">crop_name</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">class_label</span><span class="p">),</span>
-        <span class="n">data</span><span class="o">=</span><span class="n">zarr_file</span><span class="p">[</span><span class="s2">&quot;s0&quot;</span><span class="p">],</span>
+        <span class="n">data</span><span class="o">=</span><span class="n">zarr_file</span><span class="p">[</span><span class="s2">"s0"</span><span class="p">],</span>
         <span class="n">shape</span><span class="o">=</span><span class="n">shape</span><span class="p">,</span>
-        <span class="n">dtype</span><span class="o">=</span><span class="n">zarr_file</span><span class="p">[</span><span class="s2">&quot;s0&quot;</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="p">,</span>
+        <span class="n">dtype</span><span class="o">=</span><span class="n">zarr_file</span><span class="p">[</span><span class="s2">"s0"</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="p">,</span>
         <span class="n">overwrite</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
         <span class="c1"># fill_value=0,</span>
-        <span class="n">dimension_separator</span><span class="o">=</span><span class="s2">&quot;/&quot;</span><span class="p">,</span>
+        <span class="n">dimension_separator</span><span class="o">=</span><span class="s2">"/"</span><span class="p">,</span>
     <span class="p">)</span>
-    <span class="n">dataset</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">&quot;voxel_size&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">voxel_size</span>
-    <span class="n">dataset</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">&quot;translation&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">translation</span>
-    <span class="n">dataset</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">&quot;shape&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">shape</span></div>
+    <span class="n">dataset</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">"voxel_size"</span><span class="p">]</span> <span class="o">=</span> <span class="n">voxel_size</span>
+    <span class="n">dataset</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">"translation"</span><span class="p">]</span> <span class="o">=</span> <span class="n">translation</span>
+    <span class="n">dataset</span><span class="o">.</span><span class="n">attrs</span><span class="p">[</span><span class="s2">"shape"</span><span class="p">]</span> <span class="o">=</span> <span class="n">shape</span></div>
 
 
 
@@ -790,7 +844,7 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">download_file</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">dest</span><span class="p">):</span>
     <span class="n">response</span> <span class="o">=</span> <span class="n">requests</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">url</span><span class="p">)</span>
     <span class="n">response</span><span class="o">.</span><span class="n">raise_for_status</span><span class="p">()</span>
-    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">dest</span><span class="p">,</span> <span class="s2">&quot;wb&quot;</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">dest</span><span class="p">,</span> <span class="s2">"wb"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
         <span class="n">f</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">content</span><span class="p">)</span></div>
 
 
@@ -798,7 +852,7 @@
 <div class="viewcode-block" id="format_string">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.format_string">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">format_string</span><span class="p">(</span><span class="n">string</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">format_kwargs</span><span class="p">:</span> <span class="nb">dict</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Convenience function to format a string with only the keys present in both the string and in the `format_kwargs`. When all keys in the `format_kwargs` are present in `string` (in brackets), the function will return `string.format(**format_kwargs)` exactly. When none of the keys in the `format_kwargs` are present in the string, the function will return the original string, without error.</span>
 
 <span class="sd">    Parameters</span>
@@ -815,17 +869,17 @@
 
 <span class="sd">    Examples</span>
 <span class="sd">    --------</span>
-<span class="sd">    format_string(&quot;this/{thing}&quot;, {})  # returns &quot;this/{thing}&quot;</span>
-<span class="sd">    format_string(&quot;this/{thing}&quot;, {&quot;thing&quot;:&quot;that&quot;, &quot;but&quot;:&quot;not this&quot;}) # returns &quot;this/that&quot;</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    format_string("this/{thing}", {})  # returns "this/{thing}"</span>
+<span class="sd">    format_string("this/{thing}", {"thing":"that", "but":"not this"}) # returns "this/that"</span>
+<span class="sd">    """</span>
     <span class="n">new_kwargs</span> <span class="o">=</span> <span class="p">{}</span>
     <span class="c1"># Find the keys that are present in the string</span>
-    <span class="k">for</span> <span class="n">key_chunk</span> <span class="ow">in</span> <span class="n">string</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;{&quot;</span><span class="p">)[</span><span class="mi">1</span><span class="p">:]:</span>
-        <span class="n">key</span> <span class="o">=</span> <span class="n">key_chunk</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;}&quot;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="k">for</span> <span class="n">key_chunk</span> <span class="ow">in</span> <span class="n">string</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"{"</span><span class="p">)[</span><span class="mi">1</span><span class="p">:]:</span>
+        <span class="n">key</span> <span class="o">=</span> <span class="n">key_chunk</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">"}"</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
         <span class="k">if</span> <span class="n">key</span> <span class="ow">in</span> <span class="n">format_kwargs</span><span class="p">:</span>
             <span class="n">new_kwargs</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="o">=</span> <span class="n">format_kwargs</span><span class="p">[</span><span class="n">key</span><span class="p">]</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="n">new_kwargs</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;{&quot;</span> <span class="o">+</span> <span class="n">key</span> <span class="o">+</span> <span class="s2">&quot;}&quot;</span>
+            <span class="n">new_kwargs</span><span class="p">[</span><span class="n">key</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"{"</span> <span class="o">+</span> <span class="n">key</span> <span class="o">+</span> <span class="s2">"}"</span>
     <span class="n">string</span> <span class="o">=</span> <span class="n">string</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="o">**</span><span class="n">new_kwargs</span><span class="p">)</span>
     <span class="k">return</span> <span class="n">string</span></div>
 
@@ -843,18 +897,18 @@
     <span class="k">def</span><span class="w"> </span><span class="nf">replace_placeholder</span><span class="p">(</span><span class="n">m</span><span class="p">:</span> <span class="n">re</span><span class="o">.</span><span class="n">Match</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
         <span class="n">key</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">key</span> <span class="ow">in</span> <span class="n">seen</span><span class="p">:</span>
-            <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;(?P=</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">)&quot;</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"(?P=</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">)"</span>
         <span class="n">seen</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="n">key</span><span class="p">)</span>
-        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;(?P&lt;</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">&gt;.+?)&quot;</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"(?P&lt;</span><span class="si">{</span><span class="n">key</span><span class="si">}</span><span class="s2">&gt;.+?)"</span>
 
-    <span class="n">pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;</span><span class="se">\\</span><span class="s2">\{(\w+)</span><span class="se">\\</span><span class="s2">\}&quot;</span><span class="p">,</span> <span class="n">replace_placeholder</span><span class="p">,</span> <span class="n">pattern</span><span class="p">)</span>
+    <span class="n">pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s2">"</span><span class="se">\\</span><span class="s2">\{(\w+)</span><span class="se">\\</span><span class="s2">\}"</span><span class="p">,</span> <span class="n">replace_placeholder</span><span class="p">,</span> <span class="n">pattern</span><span class="p">)</span>
 
     <span class="c1"># Ensure full string match</span>
-    <span class="n">pattern</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;^</span><span class="si">{</span><span class="n">pattern</span><span class="si">}</span><span class="s2">$&quot;</span>
+    <span class="n">pattern</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"^</span><span class="si">{</span><span class="n">pattern</span><span class="si">}</span><span class="s2">$"</span>
 
     <span class="n">match</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">match</span><span class="p">(</span><span class="n">pattern</span><span class="p">,</span> <span class="n">formatted</span><span class="p">)</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">match</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;Formatted string does not match template&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"Formatted string does not match template"</span><span class="p">)</span>
 
     <span class="k">return</span> <span class="n">match</span><span class="o">.</span><span class="n">groupdict</span><span class="p">()</span></div>
 
@@ -863,27 +917,27 @@
 <div class="viewcode-block" id="get_git_hash">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.get_git_hash">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">get_git_hash</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Get the current git hash of the repository.</span>
 
 <span class="sd">    Returns</span>
 <span class="sd">    -------</span>
 <span class="sd">    str</span>
-<span class="sd">        The current git hash, or &quot;unknown&quot; if not running from a git repository.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">        The current git hash, or "unknown" if not running from a git repository.</span>
+<span class="sd">    """</span>
     <span class="k">try</span><span class="p">:</span>
         <span class="n">repo</span> <span class="o">=</span> <span class="n">git</span><span class="o">.</span><span class="n">Repo</span><span class="p">(</span><span class="n">UPath</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span><span class="p">,</span> <span class="n">search_parent_directories</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
         <span class="n">sha</span> <span class="o">=</span> <span class="n">repo</span><span class="o">.</span><span class="n">head</span><span class="o">.</span><span class="n">object</span><span class="o">.</span><span class="n">hexsha</span>
         <span class="k">return</span> <span class="n">sha</span>
     <span class="k">except</span> <span class="n">git</span><span class="o">.</span><span class="n">exc</span><span class="o">.</span><span class="n">InvalidGitRepositoryError</span><span class="p">:</span>
-        <span class="k">return</span> <span class="s2">&quot;unknown&quot;</span></div>
+        <span class="k">return</span> <span class="s2">"unknown"</span></div>
 
 
 
 <div class="viewcode-block" id="get_singleton_dim">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.get_singleton_dim">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">get_singleton_dim</span><span class="p">(</span><span class="n">shape</span><span class="p">:</span> <span class="nb">tuple</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Return the index of the first size-1 spatial dimension, or None.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Return the index of the first size-1 spatial dimension, or None."""</span>
     <span class="n">arr</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">([</span><span class="n">s</span> <span class="o">==</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">shape</span><span class="p">])[</span><span class="mi">0</span><span class="p">]</span>
     <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">arr</span><span class="p">[</span><span class="mi">0</span><span class="p">])</span> <span class="k">if</span> <span class="n">arr</span><span class="o">.</span><span class="n">size</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="kc">None</span></div>
 
@@ -892,7 +946,7 @@
 <div class="viewcode-block" id="squeeze_singleton_dim">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.squeeze_singleton_dim">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">squeeze_singleton_dim</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">dim</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Squeeze *dim* from a tensor, or from each tensor value in a dict.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Squeeze *dim* from a tensor, or from each tensor value in a dict."""</span>
     <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="nb">dict</span><span class="p">):</span>
         <span class="k">return</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">v</span><span class="o">.</span><span class="n">squeeze</span><span class="p">(</span><span class="n">dim</span><span class="o">=</span><span class="n">dim</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">data</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
     <span class="k">return</span> <span class="n">data</span><span class="o">.</span><span class="n">squeeze</span><span class="p">(</span><span class="n">dim</span><span class="o">=</span><span class="n">dim</span><span class="p">)</span></div>
@@ -902,7 +956,7 @@
 <div class="viewcode-block" id="unsqueeze_singleton_dim">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.utils.unsqueeze_singleton_dim">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">unsqueeze_singleton_dim</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">dim</span><span class="p">:</span> <span class="nb">int</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Insert *dim* into a tensor, or into each tensor value in a dict.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Insert *dim* into a tensor, or into each tensor value in a dict."""</span>
     <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="nb">dict</span><span class="p">):</span>
         <span class="k">return</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">v</span><span class="o">.</span><span class="n">unsqueeze</span><span class="p">(</span><span class="n">dim</span><span class="o">=</span><span class="n">dim</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">data</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
     <span class="k">return</span> <span class="n">data</span><span class="o">.</span><span class="n">unsqueeze</span><span class="p">(</span><span class="n">dim</span><span class="o">=</span><span class="n">dim</span><span class="p">)</span></div>
@@ -916,7 +970,7 @@
     <span class="n">classes</span><span class="p">:</span> <span class="nb">list</span><span class="p">,</span>
     <span class="n">num_channels_per_class</span><span class="p">:</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Convert raw model output into the nested dict expected by CellMapDatasetWriter.</span>
 
 <span class="sd">    The returned structure maps array-name → class-name → tensor (or tensor when</span>
@@ -939,10 +993,10 @@
 <span class="sd">    -------</span>
 <span class="sd">    dict</span>
 <span class="sd">        Nested structure suitable for writing via ``dataset_writer[idx] = ...``.</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">outputs</span><span class="p">,</span> <span class="nb">dict</span><span class="p">)</span> <span class="ow">and</span> <span class="nb">set</span><span class="p">(</span><span class="n">outputs</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span> <span class="o">==</span> <span class="nb">set</span><span class="p">(</span><span class="n">classes</span><span class="p">):</span>
         <span class="c1"># Dict keys are already the class names; values are per-class tensors</span>
-        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;output&quot;</span><span class="p">:</span> <span class="n">outputs</span><span class="p">}</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"output"</span><span class="p">:</span> <span class="n">outputs</span><span class="p">}</span>
     <span class="k">elif</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">outputs</span><span class="p">,</span> <span class="nb">dict</span><span class="p">):</span>
         <span class="c1"># Dict with non-class keys (e.g. resolution levels): split each value</span>
         <span class="n">structured</span> <span class="o">=</span> <span class="p">{}</span>
@@ -951,9 +1005,9 @@
                 <span class="n">expected_channels</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span> <span class="o">*</span> <span class="n">num_channels_per_class</span>
                 <span class="k">if</span> <span class="n">v</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">!=</span> <span class="n">expected_channels</span><span class="p">:</span>
                     <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                        <span class="sa">f</span><span class="s2">&quot;Number of output channels (</span><span class="si">{</span><span class="n">v</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) in &#39;</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">&#39; does not match &quot;</span>
-                        <span class="sa">f</span><span class="s2">&quot;expected (</span><span class="si">{</span><span class="n">expected_channels</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2"> classes × &quot;</span>
-                        <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">num_channels_per_class</span><span class="si">}</span><span class="s2"> channels per class).&quot;</span>
+                        <span class="sa">f</span><span class="s2">"Number of output channels (</span><span class="si">{</span><span class="n">v</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) in '</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">' does not match "</span>
+                        <span class="sa">f</span><span class="s2">"expected (</span><span class="si">{</span><span class="n">expected_channels</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2"> classes × "</span>
+                        <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">num_channels_per_class</span><span class="si">}</span><span class="s2"> channels per class)."</span>
                     <span class="p">)</span>
                 <span class="n">structured</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="p">{</span>
                     <span class="n">class_name</span><span class="p">:</span> <span class="n">v</span><span class="p">[</span>
@@ -966,20 +1020,20 @@
                 <span class="n">structured</span><span class="p">[</span><span class="n">k</span><span class="p">]</span> <span class="o">=</span> <span class="n">v</span>
             <span class="k">else</span><span class="p">:</span>
                 <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;Number of output channels (</span><span class="si">{</span><span class="n">v</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) does not match number of &quot;</span>
-                    <span class="sa">f</span><span class="s2">&quot;classes (</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2">). Should be a multiple of the number of classes.&quot;</span>
+                    <span class="sa">f</span><span class="s2">"Number of output channels (</span><span class="si">{</span><span class="n">v</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) does not match number of "</span>
+                    <span class="sa">f</span><span class="s2">"classes (</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2">). Should be a multiple of the number of classes."</span>
                 <span class="p">)</span>
         <span class="k">return</span> <span class="n">structured</span>
     <span class="k">elif</span> <span class="n">num_channels_per_class</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">num_channels_per_class</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">:</span>
         <span class="n">expected_channels</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span> <span class="o">*</span> <span class="n">num_channels_per_class</span>
         <span class="k">if</span> <span class="n">outputs</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">!=</span> <span class="n">expected_channels</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Number of output channels (</span><span class="si">{</span><span class="n">outputs</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) does not match &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;expected (</span><span class="si">{</span><span class="n">expected_channels</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2"> classes × &quot;</span>
-                <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">num_channels_per_class</span><span class="si">}</span><span class="s2"> channels per class).&quot;</span>
+                <span class="sa">f</span><span class="s2">"Number of output channels (</span><span class="si">{</span><span class="n">outputs</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) does not match "</span>
+                <span class="sa">f</span><span class="s2">"expected (</span><span class="si">{</span><span class="n">expected_channels</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2"> classes × "</span>
+                <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">num_channels_per_class</span><span class="si">}</span><span class="s2"> channels per class)."</span>
             <span class="p">)</span>
         <span class="k">return</span> <span class="p">{</span>
-            <span class="s2">&quot;output&quot;</span><span class="p">:</span> <span class="p">{</span>
+            <span class="s2">"output"</span><span class="p">:</span> <span class="p">{</span>
                 <span class="n">class_name</span><span class="p">:</span> <span class="n">outputs</span><span class="p">[</span>
                     <span class="p">:,</span>
                     <span class="n">i</span> <span class="o">*</span> <span class="n">num_channels_per_class</span> <span class="p">:</span> <span class="p">(</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="o">*</span> <span class="n">num_channels_per_class</span><span class="p">,</span>
@@ -988,11 +1042,11 @@
             <span class="p">}</span>
         <span class="p">}</span>
     <span class="k">elif</span> <span class="n">outputs</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">==</span> <span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">):</span>
-        <span class="k">return</span> <span class="p">{</span><span class="s2">&quot;output&quot;</span><span class="p">:</span> <span class="n">outputs</span><span class="p">}</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"output"</span><span class="p">:</span> <span class="n">outputs</span><span class="p">}</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;Number of output channels (</span><span class="si">{</span><span class="n">outputs</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) does not match number of &quot;</span>
-            <span class="sa">f</span><span class="s2">&quot;classes (</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2">). Should be a multiple of the number of classes.&quot;</span>
+            <span class="sa">f</span><span class="s2">"Number of output channels (</span><span class="si">{</span><span class="n">outputs</span><span class="o">.</span><span class="n">shape</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">) does not match number of "</span>
+            <span class="sa">f</span><span class="s2">"classes (</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="si">}</span><span class="s2">). Should be a multiple of the number of classes."</span>
         <span class="p">)</span></div>
 
 
@@ -1009,15 +1063,15 @@
 
 
 
-<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">&quot;__main__&quot;</span><span class="p">:</span>
+<span class="k">if</span> <span class="vm">__name__</span> <span class="o">==</span> <span class="s2">"__main__"</span><span class="p">:</span>
     <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">:</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Usage: python utils.py &lt;path_root&gt;&quot;</span><span class="p">)</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s2">"Usage: python utils.py &lt;path_root&gt;"</span><span class="p">)</span>
         <span class="n">sys</span><span class="o">.</span><span class="n">exit</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
-    <span class="k">elif</span> <span class="nb">len</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span> <span class="ow">or</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;dataset&quot;</span><span class="p">:</span>
+    <span class="k">elif</span> <span class="nb">len</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span> <span class="ow">or</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"dataset"</span><span class="p">:</span>
         <span class="n">construct_truth_dataset</span><span class="p">(</span>
             <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span>
         <span class="p">)</span>
-    <span class="k">elif</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">==</span> <span class="s2">&quot;manifest&quot;</span><span class="p">:</span>
+    <span class="k">elif</span> <span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"manifest"</span><span class="p">:</span>
         <span class="n">construct_test_crop_manifest</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">argv</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">verbose</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </pre></div>
 
@@ -1081,8 +1135,8 @@ By Jeff Rhoades, Emma Avetissian, Davis Vann Bennett, Marwan Zouinkhi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

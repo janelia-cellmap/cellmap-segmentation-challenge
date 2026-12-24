@@ -26,44 +26,51 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=15603566" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cellmap_segmentation_challenge/train';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://raw.githubusercontent.com/janelia-cellmap/cellmap-data/main/docs/source/_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -89,7 +96,47 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -233,11 +280,18 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -303,7 +357,7 @@
 <div class="viewcode-block" id="train">
 <a class="viewcode-back" href="../../cellmap_segmentation_challenge.html#cellmap_segmentation_challenge.train.train">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">train</span><span class="p">(</span><span class="n">config_path</span><span class="p">:</span> <span class="nb">str</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Train a model using the configuration file at the specified path. The model checkpoints and training logs, as well as the datasets used for training, will be saved to the paths specified in the configuration file.</span>
 
 <span class="sd">    Parameters</span>
@@ -311,27 +365,27 @@
 <span class="sd">    config_path : str</span>
 <span class="sd">        Path to the configuration file to use for training the model. This file should be a Python file that defines the hyperparameters and other configurations for training the model. This may include:</span>
 <span class="sd">        - base_experiment_path: Path to the base experiment directory. Default is the parent directory of the config file.</span>
-<span class="sd">        - model_save_path: Path to save the model checkpoints. Default is &#39;checkpoints/{model_name}_{epoch}.pth&#39; within the base_experiment_path.</span>
-<span class="sd">        - logs_save_path: Path to save the logs for tensorboard. Default is &#39;tensorboard/{model_name}&#39; within the base_experiment_path. Training progress may be monitored by running `tensorboard --logdir &lt;logs_save_path&gt;` in the terminal.</span>
-<span class="sd">        - datasplit_path: Path to the datasplit file that defines the train/val split the dataloader should use. Default is &#39;datasplit.csv&#39; within the base_experiment_path.</span>
+<span class="sd">        - model_save_path: Path to save the model checkpoints. Default is 'checkpoints/{model_name}_{epoch}.pth' within the base_experiment_path.</span>
+<span class="sd">        - logs_save_path: Path to save the logs for tensorboard. Default is 'tensorboard/{model_name}' within the base_experiment_path. Training progress may be monitored by running `tensorboard --logdir &lt;logs_save_path&gt;` in the terminal.</span>
+<span class="sd">        - datasplit_path: Path to the datasplit file that defines the train/val split the dataloader should use. Default is 'datasplit.csv' within the base_experiment_path.</span>
 <span class="sd">        - validation_prob: Proportion of the datasets to use for validation. This is used if the datasplit CSV specified by `datasplit_path` does not already exist. Default is 0.15.</span>
 <span class="sd">        - learning_rate: Learning rate for the optimizer. Default is 0.0001.</span>
 <span class="sd">        - batch_size: Batch size for the dataloader. Default is 8.</span>
-<span class="sd">        - input_array_info: Dictionary containing the shape and scale of the input data. Default is {&#39;shape&#39;: (1, 128, 128), &#39;scale&#39;: (8, 8, 8)}.</span>
+<span class="sd">        - input_array_info: Dictionary containing the shape and scale of the input data. Default is {'shape': (1, 128, 128), 'scale': (8, 8, 8)}.</span>
 <span class="sd">        - target_array_info: Dictionary containing the shape and scale of the target data. Default is to use `input_array_info`.</span>
 <span class="sd">        - epochs: Number of epochs to train the model for. Default is 1000.</span>
 <span class="sd">        - iterations_per_epoch: Number of iterations per epoch. Each iteration includes an independently generated random batch from the training set. Default is 1000.</span>
 <span class="sd">        - random_seed: Random seed for reproducibility. Default is 42.</span>
-<span class="sd">        - classes: List of classes to train the model to predict. This will be reflected in the data included in the datasplit, if generated de novo after calling this script. Default is [&#39;nuc&#39;, &#39;er&#39;].</span>
-<span class="sd">        - model_name: Name of the model to use. If the config file constructs the PyTorch model, this name can be anything. If the config file does not construct the PyTorch model, the model_name will need to specify which included architecture to use. This includes &#39;2d_unet&#39;, &#39;2d_resnet&#39;, &#39;3d_unet&#39;, &#39;3d_resnet&#39;, and &#39;vitnet&#39;. Default is &#39;2d_unet&#39;. See the `models` module `README.md` for more information.</span>
+<span class="sd">        - classes: List of classes to train the model to predict. This will be reflected in the data included in the datasplit, if generated de novo after calling this script. Default is ['nuc', 'er'].</span>
+<span class="sd">        - model_name: Name of the model to use. If the config file constructs the PyTorch model, this name can be anything. If the config file does not construct the PyTorch model, the model_name will need to specify which included architecture to use. This includes '2d_unet', '2d_resnet', '3d_unet', '3d_resnet', and 'vitnet'. Default is '2d_unet'. See the `models` module `README.md` for more information.</span>
 <span class="sd">        - model_to_load: Name of the pre-trained model to load. Default is the same as `model_name`.</span>
 <span class="sd">        - model_kwargs: Dictionary of keyword arguments to pass to the model constructor. Default is {}. If the PyTorch `model` is passed, this will be ignored. See the `models` module `README.md` for more information.</span>
 <span class="sd">        - model: PyTorch model to use for training. If this is provided, the `model_name` and `model_to_load` can be any string. Default is None.</span>
-<span class="sd">        - load_model: Which model checkpoint to load if it exists. Options are &#39;latest&#39; or &#39;best&#39;. If no checkpoints exist, will silently use the already initialized model. Default is &#39;latest&#39;.</span>
-<span class="sd">        - spatial_transforms: Dictionary of spatial transformations to apply to the training data. Default is {&#39;mirror&#39;: {&#39;axes&#39;: {&#39;x&#39;: 0.5, &#39;y&#39;: 0.5}}, &#39;transpose&#39;: {&#39;axes&#39;: [&#39;x&#39;, &#39;y&#39;]}, &#39;rotate&#39;: {&#39;axes&#39;: {&#39;x&#39;: [-180, 180], &#39;y&#39;: [-180, 180]}}}. See the `dataloader` module documentation for more information.</span>
+<span class="sd">        - load_model: Which model checkpoint to load if it exists. Options are 'latest' or 'best'. If no checkpoints exist, will silently use the already initialized model. Default is 'latest'.</span>
+<span class="sd">        - spatial_transforms: Dictionary of spatial transformations to apply to the training data. Default is {'mirror': {'axes': {'x': 0.5, 'y': 0.5}}, 'transpose': {'axes': ['x', 'y']}, 'rotate': {'axes': {'x': [-180, 180], 'y': [-180, 180]}}}. See the `dataloader` module documentation for more information.</span>
 <span class="sd">        - validation_time_limit: Maximum time to spend on validation in seconds. If None, there is no time limit. Default is None.</span>
 <span class="sd">        - validation_batch_limit: Maximum number of validation batches to process. If None, there is no limit. Default is None.</span>
-<span class="sd">        - device: Device to use for training. If None, will use &#39;cuda&#39; if available, &#39;mps&#39; if available, or &#39;cpu&#39; otherwise. Default is None.</span>
+<span class="sd">        - device: Device to use for training. If None, will use 'cuda' if available, 'mps' if available, or 'cpu' otherwise. Default is None.</span>
 <span class="sd">        - use_s3: Whether to use the S3 bucket for the datasplit. Default is False.</span>
 <span class="sd">        - optimizer: PyTorch optimizer to use for training. Default is `torch.optim.RAdam(model.parameters(), lr=learning_rate, decoupled_weight_decay=True)`.</span>
 <span class="sd">        - criterion: Uninstantiated PyTorch loss function to use for training. Default is `torch.nn.BCEWithLogitsLoss`.</span>
@@ -339,11 +393,11 @@
 <span class="sd">        - weight_loss: Whether to weight the loss function by class counts found in the datasets. Default is True.</span>
 <span class="sd">        - use_mutual_exclusion: Whether to use mutual exclusion to infer labels for unannotated pixels. Default is False.</span>
 <span class="sd">        - weighted_sampler: Whether to use a sampler weighted by class counts for the dataloader. Default is True.</span>
-<span class="sd">        - train_raw_value_transforms: Transform to apply to the raw values for training. Defaults to T.Compose([T.ToDtype(torch.float, scale=True), NaNtoNum({&quot;nan&quot;: 0, &quot;posinf&quot;: None, &quot;neginf&quot;: None})]) which normalizes the input data, converts it to float32, and replaces NaNs with 0. This can be used to add augmentations such as random erasing, blur, noise, etc.</span>
+<span class="sd">        - train_raw_value_transforms: Transform to apply to the raw values for training. Defaults to T.Compose([T.ToDtype(torch.float, scale=True), NaNtoNum({"nan": 0, "posinf": None, "neginf": None})]) which normalizes the input data, converts it to float32, and replaces NaNs with 0. This can be used to add augmentations such as random erasing, blur, noise, etc.</span>
 <span class="sd">        - val_raw_value_transforms: Transform to apply to the raw values for validation, similar to `train_raw_value_transforms`. Default is the same as `train_raw_value_transforms`.</span>
-<span class="sd">        - target_value_transforms: Transform to apply to the target values. Default is T.Compose([T.ToDtype(torch.float), Binarize()]) which converts the input masks to float32 and threshold at 0 (turning object ID&#39;s into binary masks for use with binary cross entropy loss). This can be used to specify other targets, such as distance transforms.</span>
+<span class="sd">        - target_value_transforms: Transform to apply to the target values. Default is T.Compose([T.ToDtype(torch.float), Binarize()]) which converts the input masks to float32 and threshold at 0 (turning object ID's into binary masks for use with binary cross entropy loss). This can be used to specify other targets, such as distance transforms.</span>
 <span class="sd">        - max_grad_norm: Maximum gradient norm for clipping. If None, no clipping is performed. Default is None. This can be useful to prevent exploding gradients which would lead to NaNs in the weights.</span>
-<span class="sd">        - force_all_classes: Whether to force all classes to be present in each batch provided by dataloaders. Can either be `True` to force this for both validation and training dataloader, `False` to force for neither, or `train` / `validate` to restrict it to training or validation, respectively. Default is &#39;validate&#39;.</span>
+<span class="sd">        - force_all_classes: Whether to force all classes to be present in each batch provided by dataloaders. Can either be `True` to force this for both validation and training dataloader, `False` to force for neither, or `train` / `validate` to restrict it to training or validation, respectively. Default is 'validate'.</span>
 <span class="sd">        - scheduler: PyTorch learning rate scheduler (or uninstantiated class) to use for training. Default is None. If provided, the scheduler will be called at the end of each epoch.</span>
 <span class="sd">        - scheduler_kwargs: Dictionary of keyword arguments to pass to the scheduler constructor. Default is {}. If `scheduler` instantiation is provided, this will be ignored.</span>
 <span class="sd">        - filter_by_scale: Whether to filter the data by scale. If True, only data with a scale less than or equal to the `input_array_info` highest resolution will be included in the datasplit. If set to a scalar value, data will be filtered for that isotropic resolution - anisotropic can be specified with a sequence of scalars. Default is False (no filtering).</span>
@@ -355,13 +409,13 @@
 <span class="sd">    -------</span>
 <span class="sd">    None</span>
 
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="c1"># Pick the fastest deterministic algorithm for the hardware</span>
     <span class="n">torch</span><span class="o">.</span><span class="n">backends</span><span class="o">.</span><span class="n">cudnn</span><span class="o">.</span><span class="n">deterministic</span> <span class="o">=</span> <span class="kc">True</span>
 
     <span class="c1"># Helper functions for memory management</span>
     <span class="k">def</span><span class="w"> </span><span class="nf">_clone_tensors</span><span class="p">(</span><span class="n">obj</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Recursively clone tensors in nested structures (dicts, lists, tuples).&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Recursively clone tensors in nested structures (dicts, lists, tuples)."""</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="nb">dict</span><span class="p">):</span>
             <span class="k">return</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">_clone_tensors</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">obj</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
         <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">obj</span><span class="p">,</span> <span class="p">(</span><span class="nb">list</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">)):</span>
@@ -370,14 +424,14 @@
         <span class="k">return</span> <span class="n">obj</span><span class="o">.</span><span class="n">detach</span><span class="p">()</span><span class="o">.</span><span class="n">clone</span><span class="p">()</span> <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">is_tensor</span><span class="p">(</span><span class="n">obj</span><span class="p">)</span> <span class="k">else</span> <span class="n">obj</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_clear_memory</span><span class="p">(</span><span class="n">force_gc</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Clear GPU cache and optionally trigger garbage collection.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Clear GPU cache and optionally trigger garbage collection."""</span>
         <span class="k">if</span> <span class="n">force_gc</span><span class="p">:</span>
             <span class="n">gc</span><span class="o">.</span><span class="n">collect</span><span class="p">()</span>
         <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">is_available</span><span class="p">():</span>
             <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">empty_cache</span><span class="p">()</span>
 
     <span class="k">def</span><span class="w"> </span><span class="nf">_save_training_batch_for_viz</span><span class="p">(</span><span class="n">batch</span><span class="p">,</span> <span class="n">inputs</span><span class="p">,</span> <span class="n">outputs</span><span class="p">,</span> <span class="n">targets</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Save a clone of the last training batch for visualization fallback.&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Save a clone of the last training batch for visualization fallback."""</span>
         <span class="k">return</span> <span class="p">(</span>
             <span class="n">_clone_tensors</span><span class="p">(</span><span class="n">batch</span><span class="p">),</span>
             <span class="n">_clone_tensors</span><span class="p">(</span><span class="n">inputs</span><span class="p">),</span>
@@ -389,107 +443,107 @@
     <span class="n">config</span> <span class="o">=</span> <span class="n">load_safe_config</span><span class="p">(</span><span class="n">config_path</span><span class="p">)</span>
     <span class="c1"># %% Set hyperparameters and other configurations from the config file</span>
     <span class="n">base_experiment_path</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
-        <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;base_experiment_path&quot;</span><span class="p">,</span> <span class="n">UPath</span><span class="p">(</span><span class="n">config_path</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span>
+        <span class="n">config</span><span class="p">,</span> <span class="s2">"base_experiment_path"</span><span class="p">,</span> <span class="n">UPath</span><span class="p">(</span><span class="n">config_path</span><span class="p">)</span><span class="o">.</span><span class="n">parent</span>
     <span class="p">)</span>
     <span class="n">base_experiment_path</span> <span class="o">=</span> <span class="n">UPath</span><span class="p">(</span><span class="n">base_experiment_path</span><span class="p">)</span>
     <span class="n">model_save_path</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;model_save_path&quot;</span><span class="p">,</span>
-        <span class="p">(</span><span class="n">base_experiment_path</span> <span class="o">/</span> <span class="s2">&quot;checkpoints&quot;</span> <span class="o">/</span> <span class="s2">&quot;</span><span class="si">{model_name}</span><span class="s2">_</span><span class="si">{epoch}</span><span class="s2">.pth&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">,</span>
+        <span class="s2">"model_save_path"</span><span class="p">,</span>
+        <span class="p">(</span><span class="n">base_experiment_path</span> <span class="o">/</span> <span class="s2">"checkpoints"</span> <span class="o">/</span> <span class="s2">"</span><span class="si">{model_name}</span><span class="s2">_</span><span class="si">{epoch}</span><span class="s2">.pth"</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">,</span>
     <span class="p">)</span>
     <span class="n">logs_save_path</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;logs_save_path&quot;</span><span class="p">,</span>
-        <span class="p">(</span><span class="n">base_experiment_path</span> <span class="o">/</span> <span class="s2">&quot;tensorboard&quot;</span> <span class="o">/</span> <span class="s2">&quot;</span><span class="si">{model_name}</span><span class="s2">&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">,</span>
+        <span class="s2">"logs_save_path"</span><span class="p">,</span>
+        <span class="p">(</span><span class="n">base_experiment_path</span> <span class="o">/</span> <span class="s2">"tensorboard"</span> <span class="o">/</span> <span class="s2">"</span><span class="si">{model_name}</span><span class="s2">"</span><span class="p">)</span><span class="o">.</span><span class="n">path</span><span class="p">,</span>
     <span class="p">)</span>
     <span class="n">datasplit_path</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
-        <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;datasplit_path&quot;</span><span class="p">,</span> <span class="p">(</span><span class="n">base_experiment_path</span> <span class="o">/</span> <span class="s2">&quot;datasplit.csv&quot;</span><span class="p">)</span><span class="o">.</span><span class="n">path</span>
+        <span class="n">config</span><span class="p">,</span> <span class="s2">"datasplit_path"</span><span class="p">,</span> <span class="p">(</span><span class="n">base_experiment_path</span> <span class="o">/</span> <span class="s2">"datasplit.csv"</span><span class="p">)</span><span class="o">.</span><span class="n">path</span>
     <span class="p">)</span>
-    <span class="n">validation_prob</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;validation_prob&quot;</span><span class="p">,</span> <span class="mf">0.15</span><span class="p">)</span>
-    <span class="n">learning_rate</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;learning_rate&quot;</span><span class="p">,</span> <span class="mf">0.0001</span><span class="p">)</span>
-    <span class="n">batch_size</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;batch_size&quot;</span><span class="p">,</span> <span class="mi">8</span><span class="p">)</span>
-    <span class="n">filter_by_scale</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;filter_by_scale&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
+    <span class="n">validation_prob</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"validation_prob"</span><span class="p">,</span> <span class="mf">0.15</span><span class="p">)</span>
+    <span class="n">learning_rate</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"learning_rate"</span><span class="p">,</span> <span class="mf">0.0001</span><span class="p">)</span>
+    <span class="n">batch_size</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"batch_size"</span><span class="p">,</span> <span class="mi">8</span><span class="p">)</span>
+    <span class="n">filter_by_scale</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"filter_by_scale"</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
     <span class="n">input_array_info</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
-        <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;input_array_info&quot;</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;shape&quot;</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">128</span><span class="p">,</span> <span class="mi">128</span><span class="p">),</span> <span class="s2">&quot;scale&quot;</span><span class="p">:</span> <span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">)}</span>
+        <span class="n">config</span><span class="p">,</span> <span class="s2">"input_array_info"</span><span class="p">,</span> <span class="p">{</span><span class="s2">"shape"</span><span class="p">:</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">128</span><span class="p">,</span> <span class="mi">128</span><span class="p">),</span> <span class="s2">"scale"</span><span class="p">:</span> <span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">,</span> <span class="mi">8</span><span class="p">)}</span>
     <span class="p">)</span>
-    <span class="n">target_array_info</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;target_array_info&quot;</span><span class="p">,</span> <span class="n">input_array_info</span><span class="p">)</span>
-    <span class="n">epochs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;epochs&quot;</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
-    <span class="n">iterations_per_epoch</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;iterations_per_epoch&quot;</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
-    <span class="n">random_seed</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;random_seed&quot;</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">,</span> <span class="s2">&quot;SEED&quot;</span><span class="p">,</span> <span class="mi">42</span><span class="p">))</span>
-    <span class="n">classes</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;classes&quot;</span><span class="p">,</span> <span class="p">[</span><span class="s2">&quot;nuc&quot;</span><span class="p">,</span> <span class="s2">&quot;er&quot;</span><span class="p">])</span>
-    <span class="n">model_name</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;model_name&quot;</span><span class="p">,</span> <span class="s2">&quot;2d_unet&quot;</span><span class="p">)</span>
-    <span class="n">model_to_load</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;model_to_load&quot;</span><span class="p">,</span> <span class="n">model_name</span><span class="p">)</span>
-    <span class="n">model_kwargs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;model_kwargs&quot;</span><span class="p">,</span> <span class="p">{})</span>
-    <span class="n">model</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;model&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">target_array_info</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"target_array_info"</span><span class="p">,</span> <span class="n">input_array_info</span><span class="p">)</span>
+    <span class="n">epochs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"epochs"</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+    <span class="n">iterations_per_epoch</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"iterations_per_epoch"</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+    <span class="n">random_seed</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"random_seed"</span><span class="p">,</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">,</span> <span class="s2">"SEED"</span><span class="p">,</span> <span class="mi">42</span><span class="p">))</span>
+    <span class="n">classes</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"classes"</span><span class="p">,</span> <span class="p">[</span><span class="s2">"nuc"</span><span class="p">,</span> <span class="s2">"er"</span><span class="p">])</span>
+    <span class="n">model_name</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"model_name"</span><span class="p">,</span> <span class="s2">"2d_unet"</span><span class="p">)</span>
+    <span class="n">model_to_load</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"model_to_load"</span><span class="p">,</span> <span class="n">model_name</span><span class="p">)</span>
+    <span class="n">model_kwargs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"model_kwargs"</span><span class="p">,</span> <span class="p">{})</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"model"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
     <span class="n">spatial_transforms</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;spatial_transforms&quot;</span><span class="p">,</span>
+        <span class="s2">"spatial_transforms"</span><span class="p">,</span>
         <span class="p">{</span>
-            <span class="s2">&quot;mirror&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;axes&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;x&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">}},</span>
-            <span class="s2">&quot;transpose&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;axes&quot;</span><span class="p">:</span> <span class="p">[</span><span class="s2">&quot;x&quot;</span><span class="p">,</span> <span class="s2">&quot;y&quot;</span><span class="p">]},</span>
-            <span class="s2">&quot;rotate&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;axes&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;x&quot;</span><span class="p">:</span> <span class="p">[</span><span class="o">-</span><span class="mi">180</span><span class="p">,</span> <span class="mi">180</span><span class="p">],</span> <span class="s2">&quot;y&quot;</span><span class="p">:</span> <span class="p">[</span><span class="o">-</span><span class="mi">180</span><span class="p">,</span> <span class="mi">180</span><span class="p">]}},</span>
+            <span class="s2">"mirror"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"axes"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"x"</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">}},</span>
+            <span class="s2">"transpose"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"axes"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"x"</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">]},</span>
+            <span class="s2">"rotate"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"axes"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"x"</span><span class="p">:</span> <span class="p">[</span><span class="o">-</span><span class="mi">180</span><span class="p">,</span> <span class="mi">180</span><span class="p">],</span> <span class="s2">"y"</span><span class="p">:</span> <span class="p">[</span><span class="o">-</span><span class="mi">180</span><span class="p">,</span> <span class="mi">180</span><span class="p">]}},</span>
         <span class="p">},</span>
     <span class="p">)</span>
-    <span class="n">validation_time_limit</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;validation_time_limit&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-    <span class="n">validation_batch_limit</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;validation_batch_limit&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-    <span class="n">device</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;device&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-    <span class="n">use_s3</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;use_s3&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
-    <span class="n">use_mutual_exclusion</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;use_mutual_exclusion&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
-    <span class="n">weighted_sampler</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;weighted_sampler&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+    <span class="n">validation_time_limit</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"validation_time_limit"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">validation_batch_limit</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"validation_batch_limit"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">device</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"device"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">use_s3</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"use_s3"</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
+    <span class="n">use_mutual_exclusion</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"use_mutual_exclusion"</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
+    <span class="n">weighted_sampler</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"weighted_sampler"</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
     <span class="n">train_raw_value_transforms</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;train_raw_value_transforms&quot;</span><span class="p">,</span>
+        <span class="s2">"train_raw_value_transforms"</span><span class="p">,</span>
         <span class="n">T</span><span class="o">.</span><span class="n">Compose</span><span class="p">(</span>
             <span class="p">[</span>
                 <span class="n">T</span><span class="o">.</span><span class="n">ToDtype</span><span class="p">(</span><span class="n">torch</span><span class="o">.</span><span class="n">float</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
-                <span class="n">NaNtoNum</span><span class="p">({</span><span class="s2">&quot;nan&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;posinf&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;neginf&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">}),</span>
+                <span class="n">NaNtoNum</span><span class="p">({</span><span class="s2">"nan"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"posinf"</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">"neginf"</span><span class="p">:</span> <span class="kc">None</span><span class="p">}),</span>
             <span class="p">],</span>
         <span class="p">),</span>
     <span class="p">)</span>
     <span class="n">val_raw_value_transforms</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;val_raw_value_transforms&quot;</span><span class="p">,</span>
+        <span class="s2">"val_raw_value_transforms"</span><span class="p">,</span>
         <span class="n">T</span><span class="o">.</span><span class="n">Compose</span><span class="p">(</span>
             <span class="p">[</span>
                 <span class="n">T</span><span class="o">.</span><span class="n">ToDtype</span><span class="p">(</span><span class="n">torch</span><span class="o">.</span><span class="n">float</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
-                <span class="n">NaNtoNum</span><span class="p">({</span><span class="s2">&quot;nan&quot;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">&quot;posinf&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">&quot;neginf&quot;</span><span class="p">:</span> <span class="kc">None</span><span class="p">}),</span>
+                <span class="n">NaNtoNum</span><span class="p">({</span><span class="s2">"nan"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"posinf"</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">"neginf"</span><span class="p">:</span> <span class="kc">None</span><span class="p">}),</span>
             <span class="p">],</span>
         <span class="p">),</span>
     <span class="p">)</span>
     <span class="n">target_value_transforms</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;target_value_transforms&quot;</span><span class="p">,</span>
+        <span class="s2">"target_value_transforms"</span><span class="p">,</span>
         <span class="n">T</span><span class="o">.</span><span class="n">Compose</span><span class="p">([</span><span class="n">T</span><span class="o">.</span><span class="n">ToDtype</span><span class="p">(</span><span class="n">torch</span><span class="o">.</span><span class="n">float</span><span class="p">,</span> <span class="n">scale</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="n">Binarize</span><span class="p">(</span><span class="mf">0.5</span><span class="p">)]),</span>
     <span class="p">)</span>
-    <span class="n">max_grad_norm</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;max_grad_norm&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
-    <span class="n">force_all_classes</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;force_all_classes&quot;</span><span class="p">,</span> <span class="s2">&quot;validate&quot;</span><span class="p">)</span>
+    <span class="n">max_grad_norm</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"max_grad_norm"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">force_all_classes</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"force_all_classes"</span><span class="p">,</span> <span class="s2">"validate"</span><span class="p">)</span>
 
     <span class="c1"># %% Define the optimizer, from the config file or default to RAdam</span>
     <span class="n">optimizer</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
         <span class="n">config</span><span class="p">,</span>
-        <span class="s2">&quot;optimizer&quot;</span><span class="p">,</span>
+        <span class="s2">"optimizer"</span><span class="p">,</span>
         <span class="n">torch</span><span class="o">.</span><span class="n">optim</span><span class="o">.</span><span class="n">RAdam</span><span class="p">(</span>
             <span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">(),</span> <span class="n">lr</span><span class="o">=</span><span class="n">learning_rate</span><span class="p">,</span> <span class="n">decoupled_weight_decay</span><span class="o">=</span><span class="kc">True</span>
         <span class="p">),</span>
     <span class="p">)</span>
 
     <span class="c1"># %% Define the scheduler, from the config file or default to None</span>
-    <span class="n">scheduler</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;scheduler&quot;</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+    <span class="n">scheduler</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"scheduler"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
     <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">scheduler</span><span class="p">,</span> <span class="nb">type</span><span class="p">):</span>
-        <span class="n">scheduler_kwargs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;scheduler_kwargs&quot;</span><span class="p">,</span> <span class="p">{})</span>
+        <span class="n">scheduler_kwargs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"scheduler_kwargs"</span><span class="p">,</span> <span class="p">{})</span>
         <span class="n">scheduler</span> <span class="o">=</span> <span class="n">scheduler</span><span class="p">(</span><span class="n">optimizer</span><span class="p">,</span> <span class="o">**</span><span class="n">scheduler_kwargs</span><span class="p">)</span>
 
     <span class="c1"># %% Define the loss function, from the config file or default to BCEWithLogitsLoss</span>
-    <span class="n">criterion</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;criterion&quot;</span><span class="p">,</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">BCEWithLogitsLoss</span><span class="p">)</span>
-    <span class="n">criterion_kwargs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;criterion_kwargs&quot;</span><span class="p">,</span> <span class="p">{})</span>
-    <span class="n">weight_loss</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;weight_loss&quot;</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
+    <span class="n">criterion</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"criterion"</span><span class="p">,</span> <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">BCEWithLogitsLoss</span><span class="p">)</span>
+    <span class="n">criterion_kwargs</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"criterion_kwargs"</span><span class="p">,</span> <span class="p">{})</span>
+    <span class="n">weight_loss</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"weight_loss"</span><span class="p">,</span> <span class="kc">True</span><span class="p">)</span>
 
     <span class="n">gradient_accumulation_steps</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span>
-        <span class="n">config</span><span class="p">,</span> <span class="s2">&quot;gradient_accumulation_steps&quot;</span><span class="p">,</span> <span class="mi">1</span>
+        <span class="n">config</span><span class="p">,</span> <span class="s2">"gradient_accumulation_steps"</span><span class="p">,</span> <span class="mi">1</span>
     <span class="p">)</span>  <span class="c1"># default to 1 for no accumulation</span>
     <span class="k">if</span> <span class="n">gradient_accumulation_steps</span> <span class="o">&lt;</span> <span class="mi">1</span><span class="p">:</span>
         <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-            <span class="sa">f</span><span class="s2">&quot;gradient_accumulation_steps must be &gt;= 1, but got </span><span class="si">{</span><span class="n">gradient_accumulation_steps</span><span class="si">}</span><span class="s2">&quot;</span>
+            <span class="sa">f</span><span class="s2">"gradient_accumulation_steps must be &gt;= 1, but got </span><span class="si">{</span><span class="n">gradient_accumulation_steps</span><span class="si">}</span><span class="s2">"</span>
         <span class="p">)</span>
 
     <span class="c1"># %% Make sure the save path exists</span>
@@ -508,14 +562,14 @@
     <span class="c1"># %% Check that the GPU is available</span>
     <span class="k">if</span> <span class="n">device</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">is_available</span><span class="p">():</span>
-            <span class="n">device</span> <span class="o">=</span> <span class="s2">&quot;cuda&quot;</span>
+            <span class="n">device</span> <span class="o">=</span> <span class="s2">"cuda"</span>
         <span class="k">elif</span> <span class="n">torch</span><span class="o">.</span><span class="n">backends</span><span class="o">.</span><span class="n">mps</span><span class="o">.</span><span class="n">is_available</span><span class="p">():</span>
-            <span class="n">device</span> <span class="o">=</span> <span class="s2">&quot;mps&quot;</span>
+            <span class="n">device</span> <span class="o">=</span> <span class="s2">"mps"</span>
         <span class="k">else</span><span class="p">:</span>
-            <span class="n">device</span> <span class="o">=</span> <span class="s2">&quot;cpu&quot;</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Training device: </span><span class="si">{</span><span class="n">device</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+            <span class="n">device</span> <span class="o">=</span> <span class="s2">"cpu"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Training device: </span><span class="si">{</span><span class="n">device</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
-    <span class="c1"># %% Make the datasplit file if it doesn&#39;t exist</span>
+    <span class="c1"># %% Make the datasplit file if it doesn't exist</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="n">datasplit_path</span><span class="p">):</span>
         <span class="k">if</span> <span class="n">filter_by_scale</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">False</span><span class="p">:</span>
             <span class="c1"># Find highest resolution scale</span>
@@ -523,15 +577,15 @@
                 <span class="n">scale</span> <span class="o">=</span> <span class="n">filter_by_scale</span>
                 <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">scale</span><span class="p">,</span> <span class="p">(</span><span class="nb">int</span><span class="p">,</span> <span class="nb">float</span><span class="p">)):</span>
                     <span class="n">scale</span> <span class="o">=</span> <span class="p">(</span><span class="n">scale</span><span class="p">,</span> <span class="n">scale</span><span class="p">,</span> <span class="n">scale</span><span class="p">)</span>
-            <span class="k">elif</span> <span class="s2">&quot;scale&quot;</span> <span class="ow">in</span> <span class="n">input_array_info</span><span class="p">:</span>
-                <span class="n">scale</span> <span class="o">=</span> <span class="n">input_array_info</span><span class="p">[</span><span class="s2">&quot;scale&quot;</span><span class="p">]</span>
+            <span class="k">elif</span> <span class="s2">"scale"</span> <span class="ow">in</span> <span class="n">input_array_info</span><span class="p">:</span>
+                <span class="n">scale</span> <span class="o">=</span> <span class="n">input_array_info</span><span class="p">[</span><span class="s2">"scale"</span><span class="p">]</span>
             <span class="k">else</span><span class="p">:</span>
                 <span class="n">highest_res</span> <span class="o">=</span> <span class="p">[</span><span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">]</span>
                 <span class="k">for</span> <span class="n">key</span><span class="p">,</span> <span class="n">info</span> <span class="ow">in</span> <span class="n">input_array_info</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-                    <span class="k">if</span> <span class="s2">&quot;scale&quot;</span> <span class="ow">in</span> <span class="n">info</span><span class="p">:</span>
-                        <span class="n">res</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="n">info</span><span class="p">[</span><span class="s2">&quot;scale&quot;</span><span class="p">])</span>
+                    <span class="k">if</span> <span class="s2">"scale"</span> <span class="ow">in</span> <span class="n">info</span><span class="p">:</span>
+                        <span class="n">res</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="n">info</span><span class="p">[</span><span class="s2">"scale"</span><span class="p">])</span>
                         <span class="k">if</span> <span class="n">res</span> <span class="o">&lt;</span> <span class="n">np</span><span class="o">.</span><span class="n">prod</span><span class="p">(</span><span class="n">highest_res</span><span class="p">):</span>
-                            <span class="n">highest_res</span> <span class="o">=</span> <span class="n">info</span><span class="p">[</span><span class="s2">&quot;scale&quot;</span><span class="p">]</span>
+                            <span class="n">highest_res</span> <span class="o">=</span> <span class="n">info</span><span class="p">[</span><span class="s2">"scale"</span><span class="p">]</span>
                 <span class="n">scale</span> <span class="o">=</span> <span class="n">highest_res</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">scale</span> <span class="o">=</span> <span class="kc">None</span>
@@ -569,34 +623,34 @@
         <span class="n">train_raw_value_transforms</span><span class="o">=</span><span class="n">train_raw_value_transforms</span><span class="p">,</span>
         <span class="n">val_raw_value_transforms</span><span class="o">=</span><span class="n">val_raw_value_transforms</span><span class="p">,</span>
         <span class="n">target_value_transforms</span><span class="o">=</span><span class="n">target_value_transforms</span><span class="p">,</span>
-        <span class="o">**</span><span class="n">config</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;dataloader_kwargs&quot;</span><span class="p">,</span> <span class="p">{}),</span>
+        <span class="o">**</span><span class="n">config</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"dataloader_kwargs"</span><span class="p">,</span> <span class="p">{}),</span>
     <span class="p">)</span>
 
     <span class="c1"># %% If no model is provided, create a new model</span>
     <span class="k">if</span> <span class="n">model</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-        <span class="k">if</span> <span class="s2">&quot;2d&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
-            <span class="k">if</span> <span class="s2">&quot;unet&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+        <span class="k">if</span> <span class="s2">"2d"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+            <span class="k">if</span> <span class="s2">"unet"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
                 <span class="n">model</span> <span class="o">=</span> <span class="n">UNet_2D</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">),</span> <span class="o">**</span><span class="n">model_kwargs</span><span class="p">)</span>
-            <span class="k">elif</span> <span class="s2">&quot;resnet&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+            <span class="k">elif</span> <span class="s2">"resnet"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
                 <span class="n">model</span> <span class="o">=</span> <span class="n">ResNet</span><span class="p">(</span><span class="n">ndims</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">output_nc</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">),</span> <span class="o">**</span><span class="n">model_kwargs</span><span class="p">)</span>
             <span class="k">else</span><span class="p">:</span>
                 <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;Unknown model name: </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2">. Preconfigured 2D models are &#39;2d_unet&#39; and &#39;2d_resnet&#39;.&quot;</span>
+                    <span class="sa">f</span><span class="s2">"Unknown model name: </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2">. Preconfigured 2D models are '2d_unet' and '2d_resnet'."</span>
                 <span class="p">)</span>
-        <span class="k">elif</span> <span class="s2">&quot;3d&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
-            <span class="k">if</span> <span class="s2">&quot;unet&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+        <span class="k">elif</span> <span class="s2">"3d"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+            <span class="k">if</span> <span class="s2">"unet"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
                 <span class="n">model</span> <span class="o">=</span> <span class="n">UNet_3D</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">),</span> <span class="o">**</span><span class="n">model_kwargs</span><span class="p">)</span>
-            <span class="k">elif</span> <span class="s2">&quot;resnet&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+            <span class="k">elif</span> <span class="s2">"resnet"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
                 <span class="n">model</span> <span class="o">=</span> <span class="n">ResNet</span><span class="p">(</span><span class="n">ndims</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">output_nc</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">),</span> <span class="o">**</span><span class="n">model_kwargs</span><span class="p">)</span>
             <span class="k">else</span><span class="p">:</span>
                 <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                    <span class="sa">f</span><span class="s2">&quot;Unknown model name: </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2">. Preconfigured 3D models are &#39;3d_unet&#39; and &#39;3d_resnet&#39;, or &#39;vitnet&#39;.&quot;</span>
+                    <span class="sa">f</span><span class="s2">"Unknown model name: </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2">. Preconfigured 3D models are '3d_unet' and '3d_resnet', or 'vitnet'."</span>
                 <span class="p">)</span>
-        <span class="k">elif</span> <span class="s2">&quot;vitnet&quot;</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
+        <span class="k">elif</span> <span class="s2">"vitnet"</span> <span class="ow">in</span> <span class="n">model_name</span><span class="o">.</span><span class="n">lower</span><span class="p">():</span>
             <span class="n">model</span> <span class="o">=</span> <span class="n">ViTVNet</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">classes</span><span class="p">),</span> <span class="o">**</span><span class="n">model_kwargs</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span>
-                <span class="sa">f</span><span class="s2">&quot;Unknown model name: </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2">. Preconfigured models are &#39;2d_unet&#39;, &#39;2d_resnet&#39;, &#39;3d_unet&#39;, &#39;3d_resnet&#39;, and &#39;vitnet&#39;. Otherwise provide a custom model as a torch.nn.Module.&quot;</span>
+                <span class="sa">f</span><span class="s2">"Unknown model name: </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2">. Preconfigured models are '2d_unet', '2d_resnet', '3d_unet', '3d_resnet', and 'vitnet'. Otherwise provide a custom model as a torch.nn.Module."</span>
             <span class="p">)</span>
 
     <span class="c1"># Optionally, load a pre-trained model</span>
@@ -616,11 +670,11 @@
     <span class="n">model</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
 
     <span class="c1"># Deduce number of spatial dimensions</span>
-    <span class="k">if</span> <span class="s2">&quot;shape&quot;</span> <span class="ow">in</span> <span class="n">target_array_info</span><span class="p">:</span>
-        <span class="n">spatial_dims</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">([</span><span class="n">s</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">target_array_info</span><span class="p">[</span><span class="s2">&quot;shape&quot;</span><span class="p">]])</span>
+    <span class="k">if</span> <span class="s2">"shape"</span> <span class="ow">in</span> <span class="n">target_array_info</span><span class="p">:</span>
+        <span class="n">spatial_dims</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">([</span><span class="n">s</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">target_array_info</span><span class="p">[</span><span class="s2">"shape"</span><span class="p">]])</span>
     <span class="k">else</span><span class="p">:</span>
         <span class="n">spatial_dims</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span>
-            <span class="p">[</span><span class="n">s</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">list</span><span class="p">(</span><span class="n">target_array_info</span><span class="o">.</span><span class="n">values</span><span class="p">())[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;shape&quot;</span><span class="p">]]</span>
+            <span class="p">[</span><span class="n">s</span> <span class="o">&gt;</span> <span class="mi">1</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">list</span><span class="p">(</span><span class="n">target_array_info</span><span class="o">.</span><span class="n">values</span><span class="p">())[</span><span class="mi">0</span><span class="p">][</span><span class="s2">"shape"</span><span class="p">]]</span>
         <span class="p">)</span>
 
     <span class="c1"># Use custom loss function wrapper that handles NaN values in the target. This works with any PyTorch loss function</span>
@@ -632,38 +686,38 @@
         <span class="n">pos_weight</span> <span class="o">=</span> <span class="n">pos_weight</span><span class="p">[:,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]</span>
         <span class="k">if</span> <span class="n">spatial_dims</span> <span class="o">==</span> <span class="mi">3</span><span class="p">:</span>
             <span class="n">pos_weight</span> <span class="o">=</span> <span class="n">pos_weight</span><span class="p">[</span><span class="o">...</span><span class="p">,</span> <span class="kc">None</span><span class="p">]</span>
-        <span class="n">criterion_kwargs</span><span class="p">[</span><span class="s2">&quot;pos_weight&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">pos_weight</span>
+        <span class="n">criterion_kwargs</span><span class="p">[</span><span class="s2">"pos_weight"</span><span class="p">]</span> <span class="o">=</span> <span class="n">pos_weight</span>
     <span class="n">criterion</span> <span class="o">=</span> <span class="n">CellMapLossWrapper</span><span class="p">(</span><span class="n">criterion</span><span class="p">,</span> <span class="o">**</span><span class="n">criterion_kwargs</span><span class="p">)</span>
 
     <span class="n">input_keys</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">train_loader</span><span class="o">.</span><span class="n">dataset</span><span class="o">.</span><span class="n">input_arrays</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span>
     <span class="n">target_keys</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">train_loader</span><span class="o">.</span><span class="n">dataset</span><span class="o">.</span><span class="n">target_arrays</span><span class="o">.</span><span class="n">keys</span><span class="p">())</span>
 
     <span class="c1"># Find singleton dimension for 2D-model squeeze/unsqueeze</span>
-    <span class="k">if</span> <span class="s2">&quot;shape&quot;</span> <span class="ow">in</span> <span class="n">input_array_info</span><span class="p">:</span>
-        <span class="n">first_input_shape</span> <span class="o">=</span> <span class="n">input_array_info</span><span class="p">[</span><span class="s2">&quot;shape&quot;</span><span class="p">]</span>
+    <span class="k">if</span> <span class="s2">"shape"</span> <span class="ow">in</span> <span class="n">input_array_info</span><span class="p">:</span>
+        <span class="n">first_input_shape</span> <span class="o">=</span> <span class="n">input_array_info</span><span class="p">[</span><span class="s2">"shape"</span><span class="p">]</span>
     <span class="k">else</span><span class="p">:</span>
-        <span class="n">first_input_shape</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">input_array_info</span><span class="o">.</span><span class="n">values</span><span class="p">())[</span><span class="mi">0</span><span class="p">][</span><span class="s2">&quot;shape&quot;</span><span class="p">]</span>
+        <span class="n">first_input_shape</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">input_array_info</span><span class="o">.</span><span class="n">values</span><span class="p">())[</span><span class="mi">0</span><span class="p">][</span><span class="s2">"shape"</span><span class="p">]</span>
     <span class="n">singleton_dim</span> <span class="o">=</span> <span class="n">get_singleton_dim</span><span class="p">(</span><span class="n">first_input_shape</span><span class="p">)</span>
 
     <span class="c1"># %% Train the model</span>
     <span class="n">post_fix_dict</span> <span class="o">=</span> <span class="p">{}</span>
 
     <span class="c1"># Define a summarywriter</span>
-    <span class="n">writer</span> <span class="o">=</span> <span class="n">SummaryWriter</span><span class="p">(</span><span class="n">format_string</span><span class="p">(</span><span class="n">logs_save_path</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;model_name&quot;</span><span class="p">:</span> <span class="n">model_name</span><span class="p">}))</span>
+    <span class="n">writer</span> <span class="o">=</span> <span class="n">SummaryWriter</span><span class="p">(</span><span class="n">format_string</span><span class="p">(</span><span class="n">logs_save_path</span><span class="p">,</span> <span class="p">{</span><span class="s2">"model_name"</span><span class="p">:</span> <span class="n">model_name</span><span class="p">}))</span>
 
     <span class="c1"># Training outer loop, across epochs</span>
     <span class="nb">print</span><span class="p">(</span>
-        <span class="sa">f</span><span class="s2">&quot;Training </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2"> for </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">epochs</span><span class="p">)</span><span class="si">}</span><span class="s2"> epochs, starting at epoch </span><span class="si">{</span><span class="n">epochs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">, iteration </span><span class="si">{</span><span class="n">n_iter</span><span class="si">}</span><span class="s2">...&quot;</span>
+        <span class="sa">f</span><span class="s2">"Training </span><span class="si">{</span><span class="n">model_name</span><span class="si">}</span><span class="s2"> for </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">epochs</span><span class="p">)</span><span class="si">}</span><span class="s2"> epochs, starting at epoch </span><span class="si">{</span><span class="n">epochs</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">, iteration </span><span class="si">{</span><span class="n">n_iter</span><span class="si">}</span><span class="s2">..."</span>
     <span class="p">)</span>
 
-    <span class="n">debug_memory</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">&quot;debug_memory&quot;</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
-    <span class="n">memory_log_steps</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">&quot;MEMORY_LOG_STEPS&quot;</span><span class="p">,</span> <span class="s2">&quot;100&quot;</span><span class="p">))</span>
+    <span class="n">debug_memory</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">config</span><span class="p">,</span> <span class="s2">"debug_memory"</span><span class="p">,</span> <span class="kc">False</span><span class="p">)</span>
+    <span class="n">memory_log_steps</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"MEMORY_LOG_STEPS"</span><span class="p">,</span> <span class="s2">"100"</span><span class="p">))</span>
     <span class="k">if</span> <span class="n">debug_memory</span><span class="p">:</span>
         <span class="k">try</span><span class="p">:</span>
             <span class="kn">import</span><span class="w"> </span><span class="nn">objgraph</span>
         <span class="k">except</span> <span class="ne">ImportError</span><span class="p">:</span>
             <span class="nb">print</span><span class="p">(</span>
-                <span class="s2">&quot;objgraph is not installed. Install it with `pip install objgraph` to enable memory debugging features.&quot;</span>
+                <span class="s2">"objgraph is not installed. Install it with `pip install objgraph` to enable memory debugging features."</span>
             <span class="p">)</span>
             <span class="n">debug_memory</span> <span class="o">=</span> <span class="kc">False</span>
         <span class="k">else</span><span class="p">:</span>
@@ -676,11 +730,11 @@
         <span class="n">model</span><span class="o">.</span><span class="n">train</span><span class="p">()</span>
 
         <span class="c1"># Training loop for the epoch</span>
-        <span class="n">post_fix_dict</span><span class="p">[</span><span class="s2">&quot;Epoch&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="n">epoch</span>
+        <span class="n">post_fix_dict</span><span class="p">[</span><span class="s2">"Epoch"</span><span class="p">]</span> <span class="o">=</span> <span class="n">epoch</span>
 
         <span class="n">epoch_bar</span> <span class="o">=</span> <span class="n">tqdm</span><span class="p">(</span>
             <span class="n">train_loader</span><span class="o">.</span><span class="n">loader</span><span class="p">,</span>
-            <span class="n">desc</span><span class="o">=</span><span class="s2">&quot;Training&quot;</span><span class="p">,</span>
+            <span class="n">desc</span><span class="o">=</span><span class="s2">"Training"</span><span class="p">,</span>
             <span class="n">dynamic_ncols</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
             <span class="n">total</span><span class="o">=</span><span class="n">iterations_per_epoch</span><span class="p">,</span>
         <span class="p">)</span>
@@ -719,13 +773,13 @@
                 <span class="n">optimizer</span><span class="o">.</span><span class="n">zero_grad</span><span class="p">()</span>
 
             <span class="c1"># Update the progress bar</span>
-            <span class="n">post_fix_dict</span><span class="p">[</span><span class="s2">&quot;Loss&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">loss</span><span class="o">.</span><span class="n">item</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span>
+            <span class="n">post_fix_dict</span><span class="p">[</span><span class="s2">"Loss"</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">loss</span><span class="o">.</span><span class="n">item</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span>
             <span class="n">epoch_bar</span><span class="o">.</span><span class="n">set_postfix</span><span class="p">(</span><span class="n">post_fix_dict</span><span class="p">)</span>
 
             <span class="c1"># Log the loss using tensorboard</span>
-            <span class="n">writer</span><span class="o">.</span><span class="n">add_scalar</span><span class="p">(</span><span class="s2">&quot;loss&quot;</span><span class="p">,</span> <span class="n">loss</span><span class="o">.</span><span class="n">item</span><span class="p">(),</span> <span class="n">n_iter</span><span class="p">)</span>
+            <span class="n">writer</span><span class="o">.</span><span class="n">add_scalar</span><span class="p">(</span><span class="s2">"loss"</span><span class="p">,</span> <span class="n">loss</span><span class="o">.</span><span class="n">item</span><span class="p">(),</span> <span class="n">n_iter</span><span class="p">)</span>
 
-            <span class="c1"># Save last batch for visualization if validation won&#39;t run</span>
+            <span class="c1"># Save last batch for visualization if validation won't run</span>
             <span class="c1"># Only save when needed to minimize memory overhead</span>
             <span class="k">if</span> <span class="n">epoch_iter</span> <span class="o">&gt;=</span> <span class="n">iterations_per_epoch</span> <span class="o">-</span> <span class="mi">1</span> <span class="ow">and</span> <span class="p">(</span>
                 <span class="n">val_loader</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">val_loader</span><span class="o">.</span><span class="n">loader</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span>
@@ -743,11 +797,11 @@
             <span class="c1"># Periodically clear GPU cache to prevent memory accumulation</span>
             <span class="k">if</span> <span class="n">epoch_iter</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="ow">and</span> <span class="n">epoch_iter</span> <span class="o">%</span> <span class="n">memory_log_steps</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
                 <span class="k">if</span> <span class="n">debug_memory</span><span class="p">:</span>
-                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Memory usage at iteration </span><span class="si">{</span><span class="n">n_iter</span><span class="si">}</span><span class="s2">:&quot;</span><span class="p">)</span>
+                    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Memory usage at iteration </span><span class="si">{</span><span class="n">n_iter</span><span class="si">}</span><span class="s2">:"</span><span class="p">)</span>
                     <span class="n">objgraph</span><span class="o">.</span><span class="n">show_growth</span><span class="p">(</span><span class="n">limit</span><span class="o">=</span><span class="mi">5</span><span class="p">)</span>
                 <span class="n">_clear_memory</span><span class="p">()</span>
 
-            <span class="c1"># Check if we&#39;ve reached the specified number of iterations for this epoch</span>
+            <span class="c1"># Check if we've reached the specified number of iterations for this epoch</span>
             <span class="k">if</span> <span class="n">epoch_iter</span> <span class="o">&gt;=</span> <span class="n">iterations_per_epoch</span> <span class="o">-</span> <span class="mi">1</span><span class="p">:</span>
                 <span class="k">break</span>
 
@@ -757,12 +811,12 @@
         <span class="k">if</span> <span class="n">scheduler</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
             <span class="c1"># Step the scheduler at the end of each epoch</span>
             <span class="n">scheduler</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>
-            <span class="n">writer</span><span class="o">.</span><span class="n">add_scalar</span><span class="p">(</span><span class="s2">&quot;lr&quot;</span><span class="p">,</span> <span class="n">scheduler</span><span class="o">.</span><span class="n">get_last_lr</span><span class="p">()[</span><span class="mi">0</span><span class="p">],</span> <span class="n">n_iter</span><span class="p">)</span>
+            <span class="n">writer</span><span class="o">.</span><span class="n">add_scalar</span><span class="p">(</span><span class="s2">"lr"</span><span class="p">,</span> <span class="n">scheduler</span><span class="o">.</span><span class="n">get_last_lr</span><span class="p">()[</span><span class="mi">0</span><span class="p">],</span> <span class="n">n_iter</span><span class="p">)</span>
 
         <span class="c1"># Save the model</span>
         <span class="n">torch</span><span class="o">.</span><span class="n">save</span><span class="p">(</span>
             <span class="n">model</span><span class="o">.</span><span class="n">state_dict</span><span class="p">(),</span>
-            <span class="n">format_string</span><span class="p">(</span><span class="n">model_save_path</span><span class="p">,</span> <span class="p">{</span><span class="s2">&quot;epoch&quot;</span><span class="p">:</span> <span class="n">epoch</span><span class="p">,</span> <span class="s2">&quot;model_name&quot;</span><span class="p">:</span> <span class="n">model_name</span><span class="p">}),</span>
+            <span class="n">format_string</span><span class="p">(</span><span class="n">model_save_path</span><span class="p">,</span> <span class="p">{</span><span class="s2">"epoch"</span><span class="p">:</span> <span class="n">epoch</span><span class="p">,</span> <span class="s2">"model_name"</span><span class="p">:</span> <span class="n">model_name</span><span class="p">}),</span>
         <span class="p">)</span>
 
         <span class="c1"># Compute the validation score by averaging the loss across the validation set</span>
@@ -774,14 +828,14 @@
                 <span class="n">val_bar</span> <span class="o">=</span> <span class="n">val_loader</span><span class="o">.</span><span class="n">loader</span>
                 <span class="n">pbar</span> <span class="o">=</span> <span class="n">tqdm</span><span class="p">(</span>
                     <span class="n">total</span><span class="o">=</span><span class="n">validation_time_limit</span><span class="p">,</span>
-                    <span class="n">desc</span><span class="o">=</span><span class="s2">&quot;Validation&quot;</span><span class="p">,</span>
-                    <span class="n">bar_format</span><span class="o">=</span><span class="s2">&quot;</span><span class="si">{l_bar}{bar}</span><span class="s2">| </span><span class="si">{remaining}</span><span class="s2">s remaining&quot;</span><span class="p">,</span>
+                    <span class="n">desc</span><span class="o">=</span><span class="s2">"Validation"</span><span class="p">,</span>
+                    <span class="n">bar_format</span><span class="o">=</span><span class="s2">"</span><span class="si">{l_bar}{bar}</span><span class="s2">| </span><span class="si">{remaining}</span><span class="s2">s remaining"</span><span class="p">,</span>
                     <span class="n">dynamic_ncols</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                 <span class="p">)</span>
             <span class="k">else</span><span class="p">:</span>
                 <span class="n">val_bar</span> <span class="o">=</span> <span class="n">tqdm</span><span class="p">(</span>
                     <span class="n">val_loader</span><span class="o">.</span><span class="n">loader</span><span class="p">,</span>
-                    <span class="n">desc</span><span class="o">=</span><span class="s2">&quot;Validation&quot;</span><span class="p">,</span>
+                    <span class="n">desc</span><span class="o">=</span><span class="s2">"Validation"</span><span class="p">,</span>
                     <span class="n">total</span><span class="o">=</span><span class="n">validation_batch_limit</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">val_loader</span><span class="o">.</span><span class="n">loader</span><span class="p">),</span>
                     <span class="n">dynamic_ncols</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
                 <span class="p">)</span>
@@ -824,10 +878,10 @@
                 <span class="n">val_score</span> <span class="o">/=</span> <span class="n">i</span>
 
                 <span class="c1"># Log the validation using tensorboard</span>
-                <span class="n">writer</span><span class="o">.</span><span class="n">add_scalar</span><span class="p">(</span><span class="s2">&quot;validation&quot;</span><span class="p">,</span> <span class="n">val_score</span><span class="p">,</span> <span class="n">n_iter</span><span class="p">)</span>
+                <span class="n">writer</span><span class="o">.</span><span class="n">add_scalar</span><span class="p">(</span><span class="s2">"validation"</span><span class="p">,</span> <span class="n">val_score</span><span class="p">,</span> <span class="n">n_iter</span><span class="p">)</span>
 
                 <span class="c1"># Update the progress bar</span>
-                <span class="n">post_fix_dict</span><span class="p">[</span><span class="s2">&quot;Validation&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">val_score</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">&quot;</span>
+                <span class="n">post_fix_dict</span><span class="p">[</span><span class="s2">"Validation"</span><span class="p">]</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">val_score</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span>
 
             <span class="c1"># Trigger garbage collection and clear GPU cache for memory no longer referenced</span>
             <span class="c1"># Note: validation batch tensors remain referenced for visualization below</span>
@@ -841,7 +895,7 @@
             <span class="n">_</span> <span class="o">=</span> <span class="n">batch</span>
             <span class="n">has_batch_for_viz</span> <span class="o">=</span> <span class="kc">True</span>
         <span class="k">except</span> <span class="ne">NameError</span><span class="p">:</span>
-            <span class="c1"># Validation didn&#39;t run, try to use saved training batch if it exists</span>
+            <span class="c1"># Validation didn't run, try to use saved training batch if it exists</span>
             <span class="k">try</span><span class="p">:</span>
                 <span class="n">batch</span> <span class="o">=</span> <span class="n">last_train_batch</span>
                 <span class="n">inputs</span> <span class="o">=</span> <span class="n">last_train_inputs</span>
@@ -849,7 +903,7 @@
                 <span class="n">targets</span> <span class="o">=</span> <span class="n">last_train_targets</span>
                 <span class="n">has_batch_for_viz</span> <span class="o">=</span> <span class="kc">True</span>
             <span class="k">except</span> <span class="ne">NameError</span><span class="p">:</span>
-                <span class="c1"># No batch available for visualization (training didn&#39;t reach last iteration)</span>
+                <span class="c1"># No batch available for visualization (training didn't reach last iteration)</span>
                 <span class="k">pass</span>
 
         <span class="c1"># Generate figures from the batch data if available</span>
@@ -867,7 +921,7 @@
                     <span class="p">)</span>
                     <span class="n">array_name</span> <span class="o">=</span> <span class="n">longest_common_substring</span><span class="p">(</span><span class="n">in_key</span><span class="p">,</span> <span class="n">target_key</span><span class="p">)</span>
                     <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">fig</span> <span class="ow">in</span> <span class="n">figs</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-                        <span class="n">writer</span><span class="o">.</span><span class="n">add_figure</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">array_name</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">,</span> <span class="n">fig</span><span class="p">,</span> <span class="n">n_iter</span><span class="p">)</span>
+                        <span class="n">writer</span><span class="o">.</span><span class="n">add_figure</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">array_name</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="n">fig</span><span class="p">,</span> <span class="n">n_iter</span><span class="p">)</span>
                         <span class="n">writer</span><span class="o">.</span><span class="n">flush</span><span class="p">()</span>  <span class="c1"># Ensure figures are written to disk</span>
                         <span class="n">plt</span><span class="o">.</span><span class="n">close</span><span class="p">(</span><span class="n">fig</span><span class="p">)</span>
 
@@ -904,7 +958,7 @@
                 <span class="n">last_train_targets</span><span class="p">,</span>
             <span class="p">)</span>
         <span class="k">except</span> <span class="ne">NameError</span><span class="p">:</span>
-            <span class="k">pass</span>  <span class="c1"># Variables don&#39;t exist if validation ran or training didn&#39;t reach the saving step</span>
+            <span class="k">pass</span>  <span class="c1"># Variables don't exist if validation ran or training didn't reach the saving step</span>
 
         <span class="c1"># Clear the GPU memory and trigger garbage collection</span>
         <span class="n">_clear_memory</span><span class="p">(</span><span class="n">force_gc</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -976,8 +1030,8 @@ By Jeff Rhoades, Emma Avetissian, Davis Vann Bennett, Marwan Zouinkhi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>

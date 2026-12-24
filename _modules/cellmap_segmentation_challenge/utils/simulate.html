@@ -26,44 +26,51 @@
   </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../../_static/styles/theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
-<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=8878045cc6db502f8baf" rel="stylesheet" />
+  <link href="../../../_static/styles/theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=90905a2f556bf617f1a9" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
-    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/styles/sphinx-book-theme.css?v=4418a689" />
     <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=15603566" />
   
   <!-- So that users can add custom icons -->
-  <script src="../../../_static/scripts/fontawesome.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=90905a2f556bf617f1a9"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf" />
-<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf" />
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
     <script src="../../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = '_modules/cellmap_segmentation_challenge/utils/simulate';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="icon" href="https://raw.githubusercontent.com/janelia-cellmap/cellmap-data/main/docs/source/_static/favicon.ico"/>
     <link rel="index" title="Index" href="../../../genindex.html" />
     <link rel="search" title="Search" href="../../../search.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
+  
+  
+  
   
   <dialog id="pst-search-dialog">
     
@@ -89,7 +96,47 @@
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -233,11 +280,18 @@
 
 
 
-<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
-  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
-  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
-  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
-</button>
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div>
 
 
 <button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
@@ -285,21 +339,21 @@
     <span class="n">empty_blob_radius</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span>  <span class="c1"># blob radius in voxels (1 =&gt; 3x3x3-ish ball)</span>
     <span class="n">max_tries</span><span class="o">=</span><span class="mi">4000</span><span class="p">,</span>
 <span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    3D spatially-realistic perturbation:</span>
 <span class="sd">      P = G, then remove FN mainly from inner boundary band, add FP mainly to outer boundary band.</span>
 <span class="sd">    Attempts to achieve IoU ~= target_iou; if exact feasibility is tricky, chooses the closest feasible pair.</span>
 
 <span class="sd">    Graceful behavior:</span>
 <span class="sd">      - If G is empty: return a small random blob of positives (size ~ empty_k).</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="n">G</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">G</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">rng</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">()</span>
 
     <span class="n">t</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">target_iou</span><span class="p">)</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mi">0</span> <span class="o">&lt;</span> <span class="n">t</span> <span class="o">&lt;=</span> <span class="mi">1</span><span class="p">):</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;target_iou must be in (0, 1].&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"target_iou must be in (0, 1]."</span><span class="p">)</span>
 
     <span class="c1"># ---- Empty GT: fail gracefully by returning some predicted positives ----</span>
     <span class="n">g</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">G</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
@@ -365,7 +419,7 @@
             <span class="n">cand</span> <span class="o">=</span> <span class="p">(</span><span class="n">err</span><span class="p">,</span> <span class="n">r</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">achieved</span><span class="p">)</span>
             <span class="k">if</span> <span class="n">best</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">or</span> <span class="n">cand</span> <span class="o">&lt;</span> <span class="n">best</span><span class="p">:</span>
                 <span class="n">best</span> <span class="o">=</span> <span class="n">cand</span>
-            <span class="c1"># If we&#39;re extremely close, stop early.</span>
+            <span class="c1"># If we're extremely close, stop early.</span>
             <span class="k">if</span> <span class="n">err</span> <span class="o">&lt;=</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">/</span> <span class="nb">max</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">g</span><span class="p">)):</span>  <span class="c1"># “one-voxel” scale tolerance</span>
                 <span class="n">found_exactish</span> <span class="o">=</span> <span class="kc">True</span>
                 <span class="k">break</span>
@@ -462,7 +516,7 @@
 <div class="viewcode-block" id="inv_normalize_distance">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.simulate.inv_normalize_distance">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">inv_normalize_distance</span><span class="p">(</span><span class="n">score</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Inverse of normalize_distance for score in (0,1]. Returns physical distance.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Inverse of normalize_distance for score in (0,1]. Returns physical distance."""</span>
     <span class="n">score</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">score</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">score</span> <span class="o">&lt;=</span> <span class="mf">0.0</span><span class="p">:</span>
         <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span>
@@ -487,7 +541,7 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_edge_margin_mm</span><span class="p">(</span><span class="n">shape</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Per-voxel minimum physical distance to array boundary.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Per-voxel minimum physical distance to array boundary."""</span>
     <span class="n">Z</span><span class="p">,</span> <span class="n">Y</span><span class="p">,</span> <span class="n">X</span> <span class="o">=</span> <span class="n">shape</span>
     <span class="n">vz</span><span class="p">,</span> <span class="n">vy</span><span class="p">,</span> <span class="n">vx</span> <span class="o">=</span> <span class="n">voxel_size</span>
     <span class="n">z</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">Z</span><span class="p">)[:,</span> <span class="kc">None</span><span class="p">,</span> <span class="kc">None</span><span class="p">]</span>
@@ -502,7 +556,7 @@
 <span class="k">def</span><span class="w"> </span><span class="nf">_pick_seed_on_surface_max_margin</span><span class="p">(</span>
     <span class="n">S</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">,</span> <span class="n">rng</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">Generator</span>
 <span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span> <span class="o">|</span> <span class="kc">None</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Pick a surface voxel flat-index, preferring max boundary margin (stable for &#39;out&#39; bumps).&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Pick a surface voxel flat-index, preferring max boundary margin (stable for 'out' bumps)."""</span>
     <span class="n">sidx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">S</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">sidx</span><span class="o">.</span><span class="n">size</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
         <span class="k">return</span> <span class="kc">None</span>
@@ -513,7 +567,7 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_max_radius_out_mm</span><span class="p">(</span><span class="n">M</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Max outward bump radius limited by distance to volume boundary.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Max outward bump radius limited by distance to volume boundary."""</span>
     <span class="n">S</span> <span class="o">=</span> <span class="n">_surface_3d</span><span class="p">(</span><span class="n">M</span><span class="p">)</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">S</span><span class="o">.</span><span class="n">any</span><span class="p">():</span>
         <span class="k">return</span> <span class="mf">0.0</span>
@@ -522,7 +576,7 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">_max_radius_in_mm</span><span class="p">(</span><span class="n">M</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;Max inward dent radius limited by object thickness.&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""Max inward dent radius limited by object thickness."""</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">M</span><span class="o">.</span><span class="n">any</span><span class="p">():</span>
         <span class="k">return</span> <span class="mf">0.0</span>
     <span class="n">dt_in</span> <span class="o">=</span> <span class="n">ndi</span><span class="o">.</span><span class="n">distance_transform_edt</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">sampling</span><span class="o">=</span><span class="n">voxel_size</span><span class="p">)</span>
@@ -535,10 +589,10 @@
 <div class="viewcode-block" id="hausdorff_voxels_mm">
 <a class="viewcode-back" href="../../../cellmap_segmentation_challenge.utils.html#cellmap_segmentation_challenge.utils.simulate.hausdorff_voxels_mm">[docs]</a>
 <span class="k">def</span><span class="w"> </span><span class="nf">hausdorff_voxels_mm</span><span class="p">(</span><span class="n">A</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">B</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Symmetric Hausdorff distance between full voxel sets A and B (physical units).</span>
-<span class="sd">    Mirrors your &quot;standard&quot; method (max of directed maxima).</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    Mirrors your "standard" method (max of directed maxima).</span>
+<span class="sd">    """</span>
     <span class="n">A</span> <span class="o">=</span> <span class="n">A</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">bool</span><span class="p">)</span>
     <span class="n">B</span> <span class="o">=</span> <span class="n">B</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">bool</span><span class="p">)</span>
     <span class="n">a_n</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">A</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
@@ -565,13 +619,13 @@
     <span class="n">gt_labels</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">,</span>
     <span class="n">target_mean_norm</span><span class="p">:</span> <span class="nb">float</span><span class="p">,</span>
     <span class="n">voxel_size</span><span class="o">=</span><span class="p">(</span><span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">),</span>
-    <span class="n">mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;out&quot;</span><span class="p">,</span>  <span class="c1"># &quot;out&quot; bump (FP), &quot;in&quot; dent (FN), &quot;random&quot;</span>
+    <span class="n">mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"out"</span><span class="p">,</span>  <span class="c1"># "out" bump (FP), "in" dent (FN), "random"</span>
     <span class="n">band_vox</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">2</span><span class="p">,</span>  <span class="c1"># thickness of patch selection around seed (in voxels)</span>
     <span class="n">avoid_instance_overlap</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>  <span class="c1"># when bumping out, only add into background</span>
     <span class="n">report</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>  <span class="c1"># compute achieved mean via hausdorff_voxels_mm (slower)</span>
     <span class="n">rng</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">Generator</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
 <span class="p">):</span>
-<span class="w">    </span><span class="sd">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="sd">"""</span>
 <span class="sd">    Perturb GT instance labels so that the mean over instances of normalize_distance(HD_i) is ~ target_mean_norm.</span>
 
 <span class="sd">    - Equal weight per instance (mean of normalized per-instance HD).</span>
@@ -582,41 +636,41 @@
 <span class="sd">      - per-instance feasibility caps (r_max)</span>
 <span class="sd">      - voxel discretization</span>
 <span class="sd">      - overlap avoidance (bumps restricted to background)</span>
-<span class="sd">    &quot;&quot;&quot;</span>
+<span class="sd">    """</span>
     <span class="k">if</span> <span class="n">rng</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
         <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">()</span>
 
     <span class="n">gt_labels</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">gt_labels</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">gt_labels</span><span class="o">.</span><span class="n">ndim</span> <span class="o">!=</span> <span class="mi">3</span><span class="p">:</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;gt_labels must be a 3D volume.&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"gt_labels must be a 3D volume."</span><span class="p">)</span>
     <span class="n">voxel_size</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">voxel_size</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">voxel_size</span><span class="o">.</span><span class="n">size</span> <span class="o">!=</span> <span class="mi">3</span><span class="p">:</span>
         <span class="n">voxel_size</span> <span class="o">=</span> <span class="n">voxel_size</span><span class="p">[</span><span class="o">-</span><span class="mi">3</span><span class="p">:]</span>
 
     <span class="n">T</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">target_mean_norm</span><span class="p">)</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="p">(</span><span class="mf">0.0</span> <span class="o">&lt;</span> <span class="n">T</span> <span class="o">&lt;=</span> <span class="mf">1.0</span><span class="p">):</span>
-        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">&quot;target_mean_norm must be in (0, 1].&quot;</span><span class="p">)</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"target_mean_norm must be in (0, 1]."</span><span class="p">)</span>
 
     <span class="n">ids</span> <span class="o">=</span> <span class="p">[</span><span class="nb">int</span><span class="p">(</span><span class="n">i</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">np</span><span class="o">.</span><span class="n">unique</span><span class="p">(</span><span class="n">gt_labels</span><span class="p">)</span> <span class="k">if</span> <span class="n">i</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">]</span>
     <span class="k">if</span> <span class="ow">not</span> <span class="n">ids</span><span class="p">:</span>
         <span class="n">out</span> <span class="o">=</span> <span class="n">gt_labels</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
         <span class="n">info</span> <span class="o">=</span> <span class="p">{</span>
-            <span class="s2">&quot;target_mean_norm&quot;</span><span class="p">:</span> <span class="n">T</span><span class="p">,</span>
-            <span class="s2">&quot;achieved_mean_norm&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
-            <span class="s2">&quot;mean_divergence&quot;</span><span class="p">:</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">T</span><span class="p">,</span>
-            <span class="s2">&quot;note&quot;</span><span class="p">:</span> <span class="s2">&quot;No instances in GT; nothing perturbed.&quot;</span><span class="p">,</span>
+            <span class="s2">"target_mean_norm"</span><span class="p">:</span> <span class="n">T</span><span class="p">,</span>
+            <span class="s2">"achieved_mean_norm"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+            <span class="s2">"mean_divergence"</span><span class="p">:</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">T</span><span class="p">,</span>
+            <span class="s2">"note"</span><span class="p">:</span> <span class="s2">"No instances in GT; nothing perturbed."</span><span class="p">,</span>
         <span class="p">}</span>
         <span class="k">return</span> <span class="p">(</span><span class="n">out</span><span class="p">,</span> <span class="n">info</span><span class="p">)</span> <span class="k">if</span> <span class="n">report</span> <span class="k">else</span> <span class="n">out</span>
 
     <span class="c1"># ---- choose per-instance feasible minima (in normalized space) ----</span>
-    <span class="c1"># If mode==&quot;random&quot;, use a conservative cap that works for either direction.</span>
+    <span class="c1"># If mode=="random", use a conservative cap that works for either direction.</span>
     <span class="n">rmax</span> <span class="o">=</span> <span class="p">{}</span>
     <span class="n">smin</span> <span class="o">=</span> <span class="p">{}</span>
     <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">ids</span><span class="p">:</span>
         <span class="n">M</span> <span class="o">=</span> <span class="n">gt_labels</span> <span class="o">==</span> <span class="n">i</span>
-        <span class="k">if</span> <span class="n">mode</span> <span class="o">==</span> <span class="s2">&quot;in&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">mode</span> <span class="o">==</span> <span class="s2">"in"</span><span class="p">:</span>
             <span class="n">r</span> <span class="o">=</span> <span class="n">_max_radius_in_mm</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span>
-        <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="s2">&quot;out&quot;</span><span class="p">:</span>
+        <span class="k">elif</span> <span class="n">mode</span> <span class="o">==</span> <span class="s2">"out"</span><span class="p">:</span>
             <span class="n">r</span> <span class="o">=</span> <span class="n">_max_radius_out_mm</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">r</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">_max_radius_in_mm</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">),</span> <span class="n">_max_radius_out_mm</span><span class="p">(</span><span class="n">M</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">))</span>
@@ -658,13 +712,13 @@
 
         <span class="c1"># pick direction if random</span>
         <span class="n">dir_mode</span> <span class="o">=</span> <span class="n">mode</span>
-        <span class="k">if</span> <span class="n">dir_mode</span> <span class="o">==</span> <span class="s2">&quot;random&quot;</span><span class="p">:</span>
-            <span class="n">dir_mode</span> <span class="o">=</span> <span class="s2">&quot;out&quot;</span> <span class="k">if</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mf">0.5</span> <span class="k">else</span> <span class="s2">&quot;in&quot;</span>
+        <span class="k">if</span> <span class="n">dir_mode</span> <span class="o">==</span> <span class="s2">"random"</span><span class="p">:</span>
+            <span class="n">dir_mode</span> <span class="o">=</span> <span class="s2">"out"</span> <span class="k">if</span> <span class="n">rng</span><span class="o">.</span><span class="n">random</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mf">0.5</span> <span class="k">else</span> <span class="s2">"in"</span>
 
         <span class="c1"># target radius in mm, capped by feasibility</span>
         <span class="n">r</span> <span class="o">=</span> <span class="n">inv_normalize_distance</span><span class="p">(</span><span class="n">target_s</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">voxel_size</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">r</span> <span class="o">==</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">:</span>
-            <span class="c1"># &quot;score 0&quot; request -&gt; use max feasible for that instance</span>
+            <span class="c1"># "score 0" request -&gt; use max feasible for that instance</span>
             <span class="n">r</span> <span class="o">=</span> <span class="n">rmax</span><span class="p">[</span><span class="n">i</span><span class="p">]</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">r</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">r</span><span class="p">),</span> <span class="n">rmax</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
@@ -677,7 +731,7 @@
             <span class="k">continue</span>
 
         <span class="c1"># seed selection</span>
-        <span class="k">if</span> <span class="n">dir_mode</span> <span class="o">==</span> <span class="s2">&quot;out&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">dir_mode</span> <span class="o">==</span> <span class="s2">"out"</span><span class="p">:</span>
             <span class="n">seed_flat</span> <span class="o">=</span> <span class="n">_pick_seed_on_surface_max_margin</span><span class="p">(</span><span class="n">S</span><span class="p">,</span> <span class="n">voxel_size</span><span class="p">,</span> <span class="n">rng</span><span class="p">)</span>
         <span class="k">else</span><span class="p">:</span>
             <span class="n">sidx</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">flatnonzero</span><span class="p">(</span><span class="n">S</span><span class="p">)</span>
@@ -695,7 +749,7 @@
         <span class="c1"># 2) push region by physical radius r using EDT to patch</span>
         <span class="n">dt_patch</span> <span class="o">=</span> <span class="n">ndi</span><span class="o">.</span><span class="n">distance_transform_edt</span><span class="p">(</span><span class="o">~</span><span class="n">patch</span><span class="p">,</span> <span class="n">sampling</span><span class="o">=</span><span class="n">voxel_size</span><span class="p">)</span>
 
-        <span class="k">if</span> <span class="n">dir_mode</span> <span class="o">==</span> <span class="s2">&quot;out&quot;</span><span class="p">:</span>
+        <span class="k">if</span> <span class="n">dir_mode</span> <span class="o">==</span> <span class="s2">"out"</span><span class="p">:</span>
             <span class="n">add</span> <span class="o">=</span> <span class="n">dt_patch</span> <span class="o">&lt;=</span> <span class="n">r</span>
             <span class="k">if</span> <span class="n">avoid_instance_overlap</span><span class="p">:</span>
                 <span class="n">add</span> <span class="o">=</span> <span class="n">add</span> <span class="o">&amp;</span> <span class="n">background</span>  <span class="c1"># only grow into background</span>
@@ -724,19 +778,19 @@
 
     <span class="n">achieved_mean</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">achieved_scores</span><span class="p">))</span> <span class="k">if</span> <span class="n">achieved_scores</span> <span class="k">else</span> <span class="mf">1.0</span>
     <span class="n">info</span> <span class="o">=</span> <span class="p">{</span>
-        <span class="s2">&quot;target_mean_norm&quot;</span><span class="p">:</span> <span class="n">T</span><span class="p">,</span>
-        <span class="s2">&quot;best_possible_mean_norm&quot;</span><span class="p">:</span> <span class="n">best_possible_mean</span><span class="p">,</span>
-        <span class="s2">&quot;achieved_mean_norm&quot;</span><span class="p">:</span> <span class="n">achieved_mean</span><span class="p">,</span>
-        <span class="s2">&quot;mean_divergence&quot;</span><span class="p">:</span> <span class="n">achieved_mean</span> <span class="o">-</span> <span class="n">T</span><span class="p">,</span>
-        <span class="s2">&quot;per_instance_requested_norm&quot;</span><span class="p">:</span> <span class="n">target_s</span><span class="p">,</span>
-        <span class="s2">&quot;per_instance_target_radius_mm&quot;</span><span class="p">:</span> <span class="n">per_instance_r</span><span class="p">,</span>
-        <span class="s2">&quot;per_instance_achieved_hd_mm&quot;</span><span class="p">:</span> <span class="n">achieved_r</span><span class="p">,</span>
-        <span class="s2">&quot;per_instance_achieved_norm&quot;</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"target_mean_norm"</span><span class="p">:</span> <span class="n">T</span><span class="p">,</span>
+        <span class="s2">"best_possible_mean_norm"</span><span class="p">:</span> <span class="n">best_possible_mean</span><span class="p">,</span>
+        <span class="s2">"achieved_mean_norm"</span><span class="p">:</span> <span class="n">achieved_mean</span><span class="p">,</span>
+        <span class="s2">"mean_divergence"</span><span class="p">:</span> <span class="n">achieved_mean</span> <span class="o">-</span> <span class="n">T</span><span class="p">,</span>
+        <span class="s2">"per_instance_requested_norm"</span><span class="p">:</span> <span class="n">target_s</span><span class="p">,</span>
+        <span class="s2">"per_instance_target_radius_mm"</span><span class="p">:</span> <span class="n">per_instance_r</span><span class="p">,</span>
+        <span class="s2">"per_instance_achieved_hd_mm"</span><span class="p">:</span> <span class="n">achieved_r</span><span class="p">,</span>
+        <span class="s2">"per_instance_achieved_norm"</span><span class="p">:</span> <span class="p">{</span>
             <span class="n">i</span><span class="p">:</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">ids</span><span class="p">,</span> <span class="n">achieved_scores</span><span class="p">)</span>
         <span class="p">},</span>
-        <span class="s2">&quot;note&quot;</span><span class="p">:</span> <span class="p">(</span>
-            <span class="s2">&quot;If target &lt; best_possible_mean_norm, target is infeasible; output is best-effort. &quot;</span>
-            <span class="s2">&quot;Nonzero divergence can also come from discretization and overlap-avoidance.&quot;</span>
+        <span class="s2">"note"</span><span class="p">:</span> <span class="p">(</span>
+            <span class="s2">"If target &lt; best_possible_mean_norm, target is infeasible; output is best-effort. "</span>
+            <span class="s2">"Nonzero divergence can also come from discretization and overlap-avoidance."</span>
         <span class="p">),</span>
     <span class="p">}</span>
     <span class="k">return</span> <span class="n">out</span><span class="p">,</span> <span class="n">info</span></div>
@@ -803,8 +857,8 @@ By Jeff Rhoades, Emma Avetissian, Davis Vann Bennett, Marwan Zouinkhi
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../../_static/scripts/bootstrap.js?digest=8878045cc6db502f8baf"></script>
-<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=8878045cc6db502f8baf"></script>
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9"></script>
 
   <footer class="bd-footer">
   </footer>
