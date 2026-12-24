@@ -32,11 +32,11 @@ Instance Segmentations
 
 - **Score Normalization and Combination**:
 
-  - The Hausdorff distance is normalized to a range of [0, 1] using the maximum distance represented by a voxel. Specifically, the normalized Hausdorff distance is :math:`1.01^{-\frac{\text{hausdorff distance}}{\|\text{voxel\_size}\|}}`.
+  - The Hausdorff distance is normalized to a range of [0.1, 1] using the maximum distance of the crop, which is half of its smallest physical side. Specifically, the normalized Hausdorff distance is :math:`0.1 + 0.9 \cdot \frac{1.01^{-d/\|\text{voxel\_size}\|} - 1.01^{-D/\|\text{voxel\_size}\|}}{1 - 1.01^{-D/\|\text{voxel\_size}\|}}`, where :math:`d` is the Hausdorff distance and :math:`D` is the maximum distance of the crop.
 
   - The combined score is calculated as the geometric mean of the F1 score and the normalized Hausdorff distance.
 
-  - The final instance score across volumes is produced by taking the average across the combined scores for each volume, normalized by the total spatial volume of each image.
+  - The F1 score and the normalized Hausdorff distance are pooled over all crops for each class. The final instance score is the mean of the combined scores of all instance classes.
 
 Semantic Segmentations
 ----------------------
@@ -47,8 +47,6 @@ Semantic Segmentations
 
   - **Intersection over Union (IoU)**: The IoU is calculated as the intersection of the predicted and ground truth segmentations divided by their union. This metric measures the overlap between the predicted and ground truth segmentations.
 
-  - **Dice Score**: The Dice score is calculated as twice the intersection of the predicted and ground truth segmentations divided by the sum of their volumes. This metric measures the similarity between the predicted and ground truth segmentations.
-
 - **Score Normalization and Combination**:
 
-  - The IoU scores are combined across all volumes to obtain the final scores, normalized by the total volume occupied by the volumes to which each IoU corresponds.
+  - The IoU of each class is calculated from the voxel counts summed over all crops. The final semantic score is the mean of the IoU of all semantic classes.
